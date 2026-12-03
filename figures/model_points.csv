@@ -1,0 +1,120 @@
+panel,model,rank,adjusted,cells
+Historical + research formal,Goedel V2 32B,76.92307692307693,0.9895146229612163,182
+Historical + research formal,Goedel-LM/Goedel-Prover-V2-8B,58.74125874125874,0.11594520698117329,367
+Historical + research formal,Kimina (release label),32.16783216783217,-0.784514567302269,166
+Historical + research formal,Pythagoras-LM/Pythagoras-Prover-4B,16.783216783216783,0.7753216231560839,345
+Historical + research formal,anthropic/opus_55_high | claude-opus-5.5 (high),89.51048951048949,0.09515991065848343,19
+Historical + research formal,deepseek-ai/DeepSeek-Prover-V2-7B,71.32867132867135,-0.25739590788260863,354
+Historical + research formal,deepseek/deepseek_v41_flash | deepseek-v4.1-flash (max),46.853146853146846,1.5092198390324627,3
+Historical + research formal,gemini/gemini-31-pro | gemini 3.1 pro preview (high),81.81818181818183,0.37373991189593725,3
+Historical + research formal,gemini/gemini-37-flash | gemini 3.7 flash (high),53.84615384615385,1.0824218892361483,7
+Historical + research formal,gemini/gemini-38-flash | gemini 3.8 flash (high),64.33566433566433,0.7569759539212598,3
+Historical + research formal,gemini/gemini-4-argon | gemini 4 argon (high),92.30769230769232,-0.06529725058478655,15
+Historical + research formal,gemini/gemini-4-carbon | gemini 4 carbon (high),97.20279720279719,0.4253669668972457,30
+Historical + research formal,gemini/gemini-4-neon-high | gemini 4 neon (high),98.60139860139863,0.8446580823285985,34
+Historical + research formal,glm/glm-51 | glm 5.1,39.86013986013986,-0.16610197530250703,1
+Historical + research formal,glm/glm-52 | glm 5.2 (max),51.048951048951054,2.4717700283642294,1
+Historical + research formal,meta/muse_spark_13 | muse spark 1.3 (max),80.4195804195804,1.0596577307356192,9
+Historical + research formal,moonshot/k31 | kimi k3.1 pro (max),83.2167832167832,0.43017072773992504,5
+Historical + research formal,openai/gpt-54 | gpt-5.4 (xhigh),85.31468531468532,0.055073778275188494,5
+Historical + research formal,openai/gpt-55 | gpt-5.5 (xhigh),88.11188811188812,0.194749177965403,5
+Historical + research formal,openai/gpt-6-astra | gpt-6 astra (max),95.80419580419583,-0.455978106421699,30
+Historical + research formal,openai/gpt-61-sol | gpt-6.1 sol (max),97.9020979020979,0.6375961821318223,14
+Historical + research formal,openai/gpt-62-astra | gpt-6.2 astra (max),99.3006993006993,-0.273463039447662,36
+Historical + research formal,openai/gpt-62-sol | gpt-6.2 sol (max),99.99999999999999,0.30455463849748493,34
+Historical + research formal,qwen/qwen3.8_2.4t_a95b | qwen3.8-2.4t-a95b (max),50.349650349650354,3.277449553214006,1
+Historical + research formal,qwen/qwen3.8_max | qwen3.8-max (max),79.72027972027972,-0.19633569406326506,13
+Historical + research formal,qwen/qwen4_max | qwen4 max,60.13986013986014,-1.3208829421542596,2
+ArXivMath answer length,anthropic/fable_51_high | claude-fable-5.1 (high),92.99665689464985,0.3894205676331673,52
+ArXivMath answer length,anthropic/fable_51_low | claude-fable-5.1 (low),57.70030033224068,0.28982581745401303,91
+ArXivMath answer length,anthropic/fable_51_max | claude-fable-5.1 (max),93.44923193840911,1.1700179670975366,115
+ArXivMath answer length,anthropic/fable_52_max | claude-fable-5.2 (max),96.47236306569269,0.0016910702056142036,95
+ArXivMath answer length,anthropic/fable_5_max | claude-fable-5 (max),90.28596618006792,1.078401377619825,109
+ArXivMath answer length,anthropic/opus_46 | claude-opus-4.6 (high),75.54877593518168,1.4147702605805106,74
+ArXivMath answer length,anthropic/opus_47 | claude-opus-4.7 (xhigh),54.59539543200552,1.020320079607614,73
+ArXivMath answer length,anthropic/opus_48_max | claude-opus-4.8 (max),82.8821229162165,1.3193654847080436,144
+ArXivMath answer length,anthropic/opus_55_high | claude-opus-5.5 (high),89.70873995699895,0.5276013085045856,215
+ArXivMath answer length,anthropic/opus_5_max | claude-opus-5 (max),86.12240527898824,0.9638045707023772,43
+ArXivMath answer length,deepseek/deepseek_v32_dec | deepseek-v3.2 (think),55.727755243962115,-0.1744999600669392,27
+ArXivMath answer length,deepseek/deepseek_v41_flash | deepseek-v4.1-flash (max),41.49842359978019,-0.3672782911727419,142
+ArXivMath answer length,deepseek/deepseek_v41_flash_1017 | deepseek-v4.1-flash-1017 (max),63.175936407403064,0.2503309750932663,58
+ArXivMath answer length,"deepseek/deepseek_v41_flash_1017-dsh | deepseek-v4.1-flash-1017 (max, dsh)",50.59095323687442,-0.42438094021037565,77
+ArXivMath answer length,deepseek/deepseek_v4_flash | deepseek-v4-flash (max),42.944339690291265,0.6787494602396829,118
+ArXivMath answer length,deepseek/deepseek_v4_pro | deepseek-v4-pro (max),67.91280425808893,0.31091436016720597,84
+ArXivMath answer length,gemini/gemini-3-flash | gemini 3 flash (high),45.3023167409036,1.2588446724527473,29
+ArXivMath answer length,gemini/gemini-31-pro | gemini 3.1 pro preview (high),79.1308584714928,1.6136747920880388,172
+ArXivMath answer length,gemini/gemini-31-pro-low | gemini 3.1 pro preview (low),40.28348464332349,1.0683139130699757,31
+ArXivMath answer length,gemini/gemini-31-pro-medium | gemini 3.1 pro preview (medium),69.96673203895527,1.1804074642411475,16
+ArXivMath answer length,gemini/gemini-35-flash | gemini 3.5 flash (high),45.47521619884303,1.3369813161012367,122
+ArXivMath answer length,gemini/gemini-36-flash | gemini 3.6 flash,53.67482246607319,1.4718040255675449,83
+ArXivMath answer length,gemini/gemini-37-flash | gemini 3.7 flash (high),52.43580745439643,1.2196939517806786,82
+ArXivMath answer length,gemini/gemini-38-flash | gemini 3.8 flash (high),58.97039293159172,1.3854535485358415,147
+ArXivMath answer length,gemini/gemini-4-argon | gemini 4 argon (high),91.63355052454334,2.220857907367127,139
+ArXivMath answer length,gemini/gemini-4-carbon | gemini 4 carbon (high),96.94882364956499,2.4943046439624217,148
+ArXivMath answer length,gemini/gemini-4-neon-high | gemini 4 neon (high),98.95365014195949,2.4995949648009286,151
+ArXivMath answer length,gemini/riftrunner | gemini 3 pro (preview),68.43637019490093,1.2046166213254819,29
+ArXivMath answer length,glm/glm-5 | glm 5,52.45349128652676,0.5047865098164587,68
+ArXivMath answer length,glm/glm-51 | glm 5.1,38.67928571845518,-0.10294049359670567,92
+ArXivMath answer length,glm/glm-52 | glm 5.2 (max),48.32420684017434,0.24937872584617007,136
+ArXivMath answer length,meta/muse_spark_11 | muse spark 1.1,38.495129126971406,0.3487456567165131,32
+ArXivMath answer length,meta/muse_spark_13 | muse spark 1.3 (max),77.22072958366884,-1.8876460474911192,135
+ArXivMath answer length,meta/muse_spark_open | muse spark open (xhigh),33.527052767286435,0.42373340039924223,91
+ArXivMath answer length,meta/muse_wonder | muse wonder (max),83.26221167416216,-3.659348053439945,74
+ArXivMath answer length,mistral/mistral_large_4 | mistral large 4 (high),28.330026533422956,-0.15497505958702204,62
+ArXivMath answer length,moonshot/k25 | kimi k2.5 (high),51.106927310966505,-1.1188959298866457,31
+ArXivMath answer length,moonshot/k26 | kimi k2.6 (high),65.13201975758619,-1.4557140400363728,56
+ArXivMath answer length,moonshot/k3 | kimi k3 (max),58.01949149458139,-0.011209331112452812,117
+ArXivMath answer length,moonshot/k31 | kimi k3.1 pro (max),77.844652725439,-0.5164086531274593,96
+ArXivMath answer length,nvidia/nemotron-3-super | nvidia-nemotron-3-super,25.37693161388383,-2.1259288994689367,35
+ArXivMath answer length,openai/gpt-52-high | gpt-5.2 (high),77.60265729017823,-0.6642495131037635,49
+ArXivMath answer length,openai/gpt-52-low | gpt-5.2 (low),24.97748232134278,-0.5589809968008782,23
+ArXivMath answer length,openai/gpt-54 | gpt-5.4 (xhigh),84.98319278415275,-0.7791701652314629,82
+ArXivMath answer length,openai/gpt-54-pro | gpt-5.4-pro (xhigh),87.55280500242135,-0.757370098863782,28
+ArXivMath answer length,openai/gpt-55 | gpt-5.5 (xhigh),87.49999999999999,-0.3525160602799466,180
+ArXivMath answer length,openai/gpt-56-sol | gpt-5.6-sol (max),91.78947407284902,0.3848030132164482,43
+ArXivMath answer length,openai/gpt-6-astra | gpt-6 astra (max),95.71782623299127,0.252900336623186,173
+ArXivMath answer length,openai/gpt-6-astra-low | gpt-6 astra (low),91.12258386989511,0.14595456477260127,130
+ArXivMath answer length,openai/gpt-6-sol | gpt-6 sol (max),94.8529411764706,0.1079521466132526,134
+ArXivMath answer length,openai/gpt-61-sol | gpt-6.1 sol (max),97.54921161251734,0.5874086094951207,232
+ArXivMath answer length,openai/gpt-62-astra | gpt-6.2 astra (max),98.93571229351855,1.1888154632752006,152
+ArXivMath answer length,openai/gpt-62-sol | gpt-6.2 sol (max),99.86382486281322,1.3191991169388126,153
+ArXivMath answer length,other/qed-nano | qed-nano,17.09675533325977,-0.1343501143707915,29
+ArXivMath answer length,qwen/qwen3.5_27b | qwen3.5-27b,29.51805788003814,1.3235052567885628,37
+ArXivMath answer length,qwen/qwen3.5_2b | qwen3.5-2b,5.104930553771468,1.1973041049601063,14
+ArXivMath answer length,qwen/qwen3.5_35b_a3b | qwen3.5-35b-a3b,29.1093039079659,1.2573786527830524,35
+ArXivMath answer length,qwen/qwen3.5_397b | qwen3.5-397b-a17b,37.28902277143486,1.0127610796850195,27
+ArXivMath answer length,qwen/qwen3.5_4b | qwen3.5-4b,14.87841124176836,1.3229880765303745,17
+ArXivMath answer length,qwen/qwen3.5_9b | qwen3.5-9b,21.43785674324962,1.3014921522854632,34
+ArXivMath answer length,qwen/qwen3.6_35b | qwen3.6-35b,16.69069134384142,1.0382822354180286,58
+ArXivMath answer length,qwen/qwen3.8_2.4t_a95b | qwen3.8-2.4t-a95b (max),46.38749252523503,0.11748300075723665,28
+ArXivMath answer length,qwen/qwen3.8_max | qwen3.8-max (max),76.46916102445358,0.23427194426523423,132
+ArXivMath answer length,qwen/qwen3_30b_a3b_2507 | qwen3-30b-a3b-2507-think,16.553134300172474,1.6124827981212044,29
+ArXivMath answer length,qwen/qwen3_4b_2507 | qwen3-4b-2507-think,8.28517206544703,1.2981066409931834,23
+ArXivMath answer length,qwen/qwen4_max | qwen4 max,55.65348734141739,0.017638397609727095,85
+ArXivMath answer length,stepfun/3.5-flash | step 3.5 flash,42.18436907541129,-0.930308996343181,77
+ArXivMath answer length,stepfun/3.7-flash | step 3.7 flash (high),23.26915593600846,-0.689530188467219,100
+ArXivMath answer length,thinkingmachines/inkling-small-1102-rc17 | inkling 2 small (0.99),29.239253200220432,-0.6543494390541434,63
+ArXivMath answer length,xai/grok-41-fast-reasoning | grok 4.1 fast (reasoning),48.00677369672349,0.09982338164101025,43
+ArXivMath answer length,xai/grok-45 | grok 4.5 (high),66.25717085452534,1.4261255971058913,38
+ArXivMath answer length,xai/grok-47 | grok 4.7 (xhigh),57.89113254746241,0.40733033163434007,127
+ArXivLean all,anthropic/opus_55_high | claude-opus-5.5 (high),88.9705882352941,-0.26889478705758874,19
+ArXivLean all,deepseek/deepseek_v41_flash | deepseek-v4.1-flash (max),47.05882352941176,-0.05125393622823519,3
+ArXivLean all,gemini/gemini-31-pro | gemini 3.1 pro preview (high),80.88235294117649,0.17209241382086157,3
+ArXivLean all,gemini/gemini-37-flash | gemini 3.7 flash (high),54.411764705882334,-0.05057251240837324,7
+ArXivLean all,gemini/gemini-38-flash | gemini 3.8 flash (high),63.23529411764705,-0.0855943964206773,3
+ArXivLean all,gemini/gemini-4-argon | gemini 4 argon (high),91.91176470588233,-0.5571346503227628,15
+ArXivLean all,gemini/gemini-4-carbon | gemini 4 carbon (high),97.05882352941174,-0.6294463307397878,30
+ArXivLean all,gemini/gemini-4-neon-high | gemini 4 neon (high),98.52941176470588,-0.6826889800768619,34
+ArXivLean all,glm/glm-51 | glm 5.1,39.705882352941174,-0.3107977291837073,1
+ArXivLean all,glm/glm-52 | glm 5.2 (max),51.470588235294116,-0.5028929293730877,1
+ArXivLean all,meta/muse_spark_13 | muse spark 1.3 (max),79.41176470588233,-0.3122324220481753,9
+ArXivLean all,moonshot/k31 | kimi k3.1 pro (max),82.35294117647057,-0.29150351902845567,5
+ArXivLean all,openai/gpt-54 | gpt-5.4 (xhigh),84.55882352941178,-0.3978161289058506,5
+ArXivLean all,openai/gpt-55 | gpt-5.5 (xhigh),87.5,-0.33067275329931695,5
+ArXivLean all,openai/gpt-6-astra | gpt-6 astra (max),95.58823529411764,-0.6045678124689656,30
+ArXivLean all,openai/gpt-61-sol | gpt-6.1 sol (max),97.79411764705883,-0.46445408746971517,14
+ArXivLean all,openai/gpt-62-astra | gpt-6.2 astra (max),99.26470588235296,-0.9969894130471236,36
+ArXivLean all,openai/gpt-62-sol | gpt-6.2 sol (max),99.99999999999999,-0.7601470371339921,34
+ArXivLean all,qwen/qwen3.8_2.4t_a95b | qwen3.8-2.4t-a95b (max),50.735294117647065,-1.8754632838065122,1
+ArXivLean all,qwen/qwen3.8_max | qwen3.8-max (max),78.6764705882353,-0.16419395180070423,13
+ArXivLean all,qwen/qwen4_max | qwen4 max,60.294117647058826,0.13036594592492148,2

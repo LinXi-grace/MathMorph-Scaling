@@ -1,0 +1,7 @@
+benchmark,protocol,lower,higher,lower_score,higher_score
+CombiBench,pass@16 CoT,Kimina Preview,DeepSeek-Prover-V2-7B,7/100,10/100
+CombiBench,pass@16 CoT,DeepSeek-Prover-V2-7B,DeepSeek-Prover-V2-671B,10/100,12/100
+ProofNet-test,pass@32 CoT,DeepSeek-Prover-V2-7B,DeepSeek-Prover-V2-671B,23.0%,30.5%
+ProverBench,pass@32 CoT,DeepSeek-Prover-V2-7B,DeepSeek-Prover-V2-671B,49.0%,52.9%
+PutnamBench,pass@32,DeepSeek-Prover-V2-671B,Goedel-Prover-V2-32B standard,22,43
+PutnamBench,pass@32,Goedel-Prover-V2-32B standard,Goedel-Prover-V2-32B self-correction,43,57

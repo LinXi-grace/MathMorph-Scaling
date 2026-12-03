@@ -1,0 +1,328 @@
+panel,metric,subset,reason,lower_models,upper_models,lower_items,upper_items
+ArXivLean all,tokens,identical,insufficient within-side support,5,16,1,58
+ArXivLean all,new_tokens,identical,insufficient within-side support,5,16,1,58
+ArXivLean all,helper,identical,insufficient within-side support,5,16,1,58
+ArXivLean all,top_width,identical,insufficient within-side support,5,16,1,58
+ArXivLean all,top_depth,identical,insufficient within-side support,5,16,1,58
+ArXivLean all,compression_log,identical,insufficient within-side support,5,16,1,58
+ArXivLean all,nodes,identical,insufficient within-side support,5,16,1,58
+ArXivLean all,width,identical,insufficient within-side support,5,16,1,58
+ArXivLean all,depth,identical,insufficient within-side support,5,16,1,58
+ArXivLean all,area,identical,insufficient within-side support,5,16,1,58
+ArXivLean all,tree,identical,insufficient within-side support,5,16,1,58
+ArXivLean all,kernel_depth,identical,insufficient within-side support,5,16,1,58
+ArXivLean all,dag,identical,insufficient within-side support,5,16,1,58
+ArXivLean all,kernel_log_expansion,identical,insufficient within-side support,5,16,1,58
+ArXivLean all,kernel_log_sharing,identical,insufficient within-side support,5,16,1,58
+ArXivLean june,tokens,identical,insufficient within-side support,2,5,0,13
+ArXivLean june,new_tokens,identical,insufficient within-side support,2,5,0,13
+ArXivLean june,helper,identical,insufficient within-side support,2,5,0,13
+ArXivLean june,top_width,identical,insufficient within-side support,2,5,0,13
+ArXivLean june,top_depth,identical,insufficient within-side support,2,5,0,13
+ArXivLean june,compression_log,identical,insufficient within-side support,2,5,0,13
+ArXivLean june,nodes,identical,insufficient within-side support,2,5,0,13
+ArXivLean june,width,identical,insufficient within-side support,2,5,0,13
+ArXivLean june,depth,identical,insufficient within-side support,2,5,0,13
+ArXivLean june,area,identical,insufficient within-side support,2,5,0,13
+ArXivLean june,tree,identical,insufficient within-side support,2,5,0,13
+ArXivLean june,kernel_depth,identical,insufficient within-side support,2,5,0,13
+ArXivLean june,dag,identical,insufficient within-side support,2,5,0,13
+ArXivLean june,kernel_log_expansion,identical,insufficient within-side support,2,5,0,13
+ArXivLean june,kernel_log_sharing,identical,insufficient within-side support,2,5,0,13
+ArXivLean june,tokens,identical,insufficient within-side support,6,1,12,0
+ArXivLean june,new_tokens,identical,insufficient within-side support,6,1,12,0
+ArXivLean june,helper,identical,insufficient within-side support,6,1,12,0
+ArXivLean june,top_width,identical,insufficient within-side support,6,1,12,0
+ArXivLean june,top_depth,identical,insufficient within-side support,6,1,12,0
+ArXivLean june,compression_log,identical,insufficient within-side support,6,1,12,0
+ArXivLean june,nodes,identical,insufficient within-side support,6,1,12,0
+ArXivLean june,width,identical,insufficient within-side support,6,1,12,0
+ArXivLean june,depth,identical,insufficient within-side support,6,1,12,0
+ArXivLean june,area,identical,insufficient within-side support,6,1,12,0
+ArXivLean june,tree,identical,insufficient within-side support,6,1,12,0
+ArXivLean june,kernel_depth,identical,insufficient within-side support,6,1,12,0
+ArXivLean june,dag,identical,insufficient within-side support,6,1,12,0
+ArXivLean june,kernel_log_expansion,identical,insufficient within-side support,6,1,12,0
+ArXivLean june,kernel_log_sharing,identical,insufficient within-side support,6,1,12,0
+ArXivLean march,tokens,identical,insufficient within-side support,1,3,0,5
+ArXivLean march,new_tokens,identical,insufficient within-side support,1,3,0,5
+ArXivLean march,helper,identical,insufficient within-side support,1,3,0,5
+ArXivLean march,top_width,identical,insufficient within-side support,1,3,0,5
+ArXivLean march,top_depth,identical,insufficient within-side support,1,3,0,5
+ArXivLean march,compression_log,identical,insufficient within-side support,1,3,0,5
+ArXivLean march,nodes,identical,insufficient within-side support,1,3,0,5
+ArXivLean march,width,identical,insufficient within-side support,1,3,0,5
+ArXivLean march,depth,identical,insufficient within-side support,1,3,0,5
+ArXivLean march,area,identical,insufficient within-side support,1,3,0,5
+ArXivLean march,tree,identical,insufficient within-side support,1,3,0,5
+ArXivLean march,kernel_depth,identical,insufficient within-side support,1,3,0,5
+ArXivLean march,dag,identical,insufficient within-side support,1,3,0,5
+ArXivLean march,kernel_log_expansion,identical,insufficient within-side support,1,3,0,5
+ArXivLean march,kernel_log_sharing,identical,insufficient within-side support,1,3,0,5
+ArXivLean march,tokens,identical,insufficient within-side support,3,1,3,0
+ArXivLean march,new_tokens,identical,insufficient within-side support,3,1,3,0
+ArXivLean march,helper,identical,insufficient within-side support,3,1,3,0
+ArXivLean march,top_width,identical,insufficient within-side support,3,1,3,0
+ArXivLean march,top_depth,identical,insufficient within-side support,3,1,3,0
+ArXivLean march,compression_log,identical,insufficient within-side support,3,1,3,0
+ArXivLean march,nodes,identical,insufficient within-side support,3,1,3,0
+ArXivLean march,width,identical,insufficient within-side support,3,1,3,0
+ArXivLean march,depth,identical,insufficient within-side support,3,1,3,0
+ArXivLean march,area,identical,insufficient within-side support,3,1,3,0
+ArXivLean march,tree,identical,insufficient within-side support,3,1,3,0
+ArXivLean march,kernel_depth,identical,insufficient within-side support,3,1,3,0
+ArXivLean march,dag,identical,insufficient within-side support,3,1,3,0
+ArXivLean march,kernel_log_expansion,identical,insufficient within-side support,3,1,3,0
+ArXivLean march,kernel_log_sharing,identical,insufficient within-side support,3,1,3,0
+ArXivLean september,tokens,identical,insufficient within-side support,2,10,1,40
+ArXivLean september,new_tokens,identical,insufficient within-side support,2,10,1,40
+ArXivLean september,helper,identical,insufficient within-side support,2,10,1,40
+ArXivLean september,top_width,identical,insufficient within-side support,2,10,1,40
+ArXivLean september,top_depth,identical,insufficient within-side support,2,10,1,40
+ArXivLean september,compression_log,identical,insufficient within-side support,2,10,1,40
+ArXivLean september,nodes,identical,insufficient within-side support,2,10,1,40
+ArXivLean september,width,identical,insufficient within-side support,2,10,1,40
+ArXivLean september,depth,identical,insufficient within-side support,2,10,1,40
+ArXivLean september,area,identical,insufficient within-side support,2,10,1,40
+ArXivLean september,tree,identical,insufficient within-side support,2,10,1,40
+ArXivLean september,kernel_depth,identical,insufficient within-side support,2,10,1,40
+ArXivLean september,dag,identical,insufficient within-side support,2,10,1,40
+ArXivLean september,kernel_log_expansion,identical,insufficient within-side support,2,10,1,40
+ArXivLean september,kernel_log_sharing,identical,insufficient within-side support,2,10,1,40
+Historical machine,tokens,all,insufficient within-side support,4,1,368,0
+Historical machine,width,all,insufficient within-side support,4,1,362,0
+Historical machine,depth,all,insufficient within-side support,4,1,362,0
+Historical machine,area,all,insufficient within-side support,4,1,362,0
+Historical machine,nodes,all,insufficient within-side support,4,1,362,0
+Historical machine,reuse,all,insufficient within-side support,4,1,362,0
+Historical human distance,tokens,all,insufficient within-side support,4,1,26,0
+Historical human distance,width,all,insufficient within-side support,4,1,25,0
+Historical human distance,depth,all,insufficient within-side support,4,1,25,0
+Historical human distance,area,all,insufficient within-side support,4,1,25,0
+Historical human distance,nodes,all,insufficient within-side support,4,1,25,0
+Historical human distance,reuse,all,insufficient within-side support,4,1,25,0
+EPFL minif2f,tokens,all,insufficient within-side support,2,1,360,0
+EPFL minif2f,nodes,all,insufficient within-side support,2,1,354,0
+EPFL minif2f,width,all,insufficient within-side support,2,1,354,0
+EPFL minif2f,area,all,insufficient within-side support,2,1,354,0
+EPFL minif2f,depth,all,insufficient within-side support,2,1,354,0
+EPFL minif2f,peak,all,insufficient within-side support,2,1,354,0
+EPFL minif2f,reuse,all,insufficient within-side support,2,1,354,0
+EPFL minif2f,width_per_node,all,insufficient within-side support,2,1,354,0
+EPFL minif2f,area_per_node,all,insufficient within-side support,2,1,354,0
+EPFL minif2f,tokens,all,insufficient within-side support,3,0,379,0
+EPFL minif2f,nodes,all,insufficient within-side support,3,0,373,0
+EPFL minif2f,width,all,insufficient within-side support,3,0,373,0
+EPFL minif2f,area,all,insufficient within-side support,3,0,373,0
+EPFL minif2f,depth,all,insufficient within-side support,3,0,373,0
+EPFL minif2f,peak,all,insufficient within-side support,3,0,373,0
+EPFL minif2f,reuse,all,insufficient within-side support,3,0,373,0
+EPFL minif2f,width_per_node,all,insufficient within-side support,3,0,373,0
+EPFL minif2f,area_per_node,all,insufficient within-side support,3,0,373,0
+EPFL proofnet,tokens,all,insufficient within-side support,2,1,31,0
+EPFL proofnet,nodes,all,insufficient within-side support,2,1,31,0
+EPFL proofnet,width,all,insufficient within-side support,2,1,31,0
+EPFL proofnet,area,all,insufficient within-side support,2,1,31,0
+EPFL proofnet,depth,all,insufficient within-side support,2,1,31,0
+EPFL proofnet,peak,all,insufficient within-side support,2,1,31,0
+EPFL proofnet,reuse,all,insufficient within-side support,2,1,31,0
+EPFL proofnet,width_per_node,all,insufficient within-side support,2,1,31,0
+EPFL proofnet,area_per_node,all,insufficient within-side support,2,1,31,0
+EPFL proofnet,tokens,all,insufficient within-side support,3,1,45,0
+EPFL proofnet,nodes,all,insufficient within-side support,3,1,45,0
+EPFL proofnet,width,all,insufficient within-side support,3,1,45,0
+EPFL proofnet,area,all,insufficient within-side support,3,1,45,0
+EPFL proofnet,depth,all,insufficient within-side support,3,1,45,0
+EPFL proofnet,peak,all,insufficient within-side support,3,1,45,0
+EPFL proofnet,reuse,all,insufficient within-side support,3,1,45,0
+EPFL proofnet,width_per_node,all,insufficient within-side support,3,1,45,0
+EPFL proofnet,area_per_node,all,insufficient within-side support,3,1,45,0
+Yidan minif2f,tokens,all,insufficient within-side support,3,1,192,0
+Yidan minif2f,nodes,all,insufficient within-side support,3,1,189,0
+Yidan minif2f,width,all,insufficient within-side support,3,1,189,0
+Yidan minif2f,area,all,insufficient within-side support,3,1,189,0
+Yidan minif2f,depth,all,insufficient within-side support,3,1,189,0
+Yidan minif2f,peak,all,insufficient within-side support,3,1,189,0
+Yidan minif2f,reuse,all,insufficient within-side support,3,1,189,0
+Yidan minif2f,width_per_node,all,insufficient within-side support,3,1,189,0
+Yidan minif2f,area_per_node,all,insufficient within-side support,3,1,189,0
+historical fate_h,tokens,all,insufficient within-side support,2,2,1,2
+historical fate_h,width,all,insufficient within-side support,2,2,1,2
+historical fate_h,depth,all,insufficient within-side support,2,2,1,2
+historical fate_h,area,all,insufficient within-side support,2,2,1,2
+historical fate_h,nodes,all,insufficient within-side support,2,2,1,2
+historical fate_h,reuse,all,insufficient within-side support,2,2,1,2
+historical fate_h,tokens,all,insufficient within-side support,3,1,1,0
+historical fate_h,width,all,insufficient within-side support,3,1,1,0
+historical fate_h,depth,all,insufficient within-side support,3,1,1,0
+historical fate_h,area,all,insufficient within-side support,3,1,1,0
+historical fate_h,nodes,all,insufficient within-side support,3,1,1,0
+historical fate_h,reuse,all,insufficient within-side support,3,1,1,0
+historical fate_m,tokens,all,insufficient within-side support,3,1,47,0
+historical fate_m,width,all,insufficient within-side support,3,1,47,0
+historical fate_m,depth,all,insufficient within-side support,3,1,47,0
+historical fate_m,area,all,insufficient within-side support,3,1,47,0
+historical fate_m,nodes,all,insufficient within-side support,3,1,47,0
+historical fate_m,reuse,all,insufficient within-side support,3,1,47,0
+historical proofnet,tokens,all,insufficient within-side support,3,1,25,0
+historical proofnet,width,all,insufficient within-side support,3,1,25,0
+historical proofnet,depth,all,insufficient within-side support,3,1,25,0
+historical proofnet,area,all,insufficient within-side support,3,1,25,0
+historical proofnet,nodes,all,insufficient within-side support,3,1,25,0
+historical proofnet,reuse,all,insufficient within-side support,3,1,25,0
+historical proofnet,tokens,all,insufficient within-side support,4,1,26,0
+historical proofnet,width,all,insufficient within-side support,4,1,26,0
+historical proofnet,depth,all,insufficient within-side support,4,1,26,0
+historical proofnet,area,all,insufficient within-side support,4,1,26,0
+historical proofnet,nodes,all,insufficient within-side support,4,1,26,0
+historical proofnet,reuse,all,insufficient within-side support,4,1,26,0
+historical putnam,tokens,all,insufficient within-side support,1,1,0,0
+historical putnam,width,all,insufficient within-side support,1,1,0,0
+historical putnam,depth,all,insufficient within-side support,1,1,0,0
+historical putnam,area,all,insufficient within-side support,1,1,0,0
+historical putnam,nodes,all,insufficient within-side support,1,1,0,0
+historical putnam,reuse,all,insufficient within-side support,1,1,0,0
+historical putnam,tokens,all,insufficient within-side support,2,0,9,0
+historical putnam,width,all,insufficient within-side support,2,0,8,0
+historical putnam,depth,all,insufficient within-side support,2,0,8,0
+historical putnam,area,all,insufficient within-side support,2,0,8,0
+historical putnam,nodes,all,insufficient within-side support,2,0,8,0
+historical putnam,reuse,all,insufficient within-side support,2,0,8,0
+Historical human certificate distance,kernel_tree,all,insufficient within-side support,3,1,13,0
+Historical human certificate distance,kernel_depth,all,insufficient within-side support,3,1,13,0
+Historical human certificate distance,kernel_dag,all,insufficient within-side support,3,1,13,0
+Historical human certificate distance,family,all,insufficient within-side support,3,1,13,0
+Historical human certificate distance,reuse,all,insufficient within-side support,3,1,13,0
+Historical human certificate distance,peak,all,insufficient within-side support,3,1,13,0
+DeDeo attributed miniF2F,n_lines,all,insufficient within-side support,1,1,0,0
+DeDeo attributed miniF2F,n_have,all,insufficient within-side support,1,1,0,0
+DeDeo attributed miniF2F,n_distinct_premises,all,insufficient within-side support,1,1,0,0
+DeDeo attributed miniF2F,n_lines,all,insufficient within-side support,2,0,90,0
+DeDeo attributed miniF2F,n_have,all,insufficient within-side support,2,0,90,0
+DeDeo attributed miniF2F,n_distinct_premises,all,insufficient within-side support,2,0,90,0
+Historical + research formal,tokens,historical,insufficient within-side support,4,1,368,0
+Historical + research formal,width,historical,insufficient within-side support,4,1,362,0
+Historical + research formal,depth,historical,insufficient within-side support,4,1,362,0
+Historical + research formal,area,historical,insufficient within-side support,4,1,362,0
+Historical + research formal,nodes,historical,insufficient within-side support,4,1,362,0
+Historical + research formal,reuse,historical,insufficient within-side support,4,1,362,0
+OPC human distance,human_word_distance,all,insufficient within-side support,5,1,166,0
+OPC human distance,human_char_distance,all,insufficient within-side support,5,1,166,0
+OPC human distance,human_word_distance,all,insufficient within-side support,6,0,187,0
+OPC human distance,human_char_distance,all,insufficient within-side support,6,0,187,0
+OPC named results,recall,all,insufficient within-side support,4,1,25,0
+OPC named results,jaccard,all,insufficient within-side support,4,1,39,0
+OPC named results,recall,all,insufficient within-side support,5,0,30,0
+OPC named results,jaccard,all,insufficient within-side support,5,0,50,0
+usamo_2025 / chen,distance,all,insufficient within-side support,2,1,2,0
+usamo_2025 / chen,signed,all,insufficient within-side support,2,1,2,0
+usamo_2025 / chen,distance,all,insufficient within-side support,3,0,2,0
+usamo_2025 / chen,signed,all,insufficient within-side support,3,0,2,0
+usamo_2025 / dataset_sample,distance,all,insufficient within-side support,2,1,2,0
+usamo_2025 / dataset_sample,signed,all,insufficient within-side support,2,1,2,0
+usamo_2025 / dataset_sample,distance,all,insufficient within-side support,3,0,2,0
+usamo_2025 / dataset_sample,signed,all,insufficient within-side support,3,0,2,0
+usamo_2026 / chen,distance,all,insufficient within-side support,3,6,1,4
+usamo_2026 / chen,signed,all,insufficient within-side support,3,6,1,4
+usamo_2026 / chen,distance,all,insufficient within-side support,8,1,3,0
+usamo_2026 / chen,signed,all,insufficient within-side support,8,1,3,0
+usamo_2026 / dataset_sample,distance,all,insufficient within-side support,8,1,5,0
+usamo_2026 / dataset_sample,signed,all,insufficient within-side support,8,1,5,0
+Putnam official alternatives,first,all,insufficient within-side support,0,3,0,4
+Putnam official alternatives,nearest,all,insufficient within-side support,0,3,0,4
+Putnam official alternatives,mean_distance,all,insufficient within-side support,0,3,0,4
+Putnam official alternatives,first,all,insufficient within-side support,1,2,0,4
+Putnam official alternatives,nearest,all,insufficient within-side support,1,2,0,4
+Putnam official alternatives,mean_distance,all,insufficient within-side support,1,2,0,4
+Putnam official alternatives,first,all,insufficient within-side support,2,1,3,0
+Putnam official alternatives,nearest,all,insufficient within-side support,2,1,3,0
+Putnam official alternatives,mean_distance,all,insufficient within-side support,2,1,3,0
+MathArena__putnam_2025_outputs,log_words,all,insufficient within-side support,0,3,0,4
+MathArena__putnam_2025_outputs,log_words,all,insufficient within-side support,1,2,0,4
+MathArena__putnam_2025_outputs,log_words,all,insufficient within-side support,2,1,3,0
+MathArena__usamo_2025_outputs,log_words,all,insufficient within-side support,2,1,2,0
+MathArena__usamo_2025_outputs,log_words,all,insufficient within-side support,3,0,2,0
+MathArena__usamo_2026_outputs,log_words,all,insufficient within-side support,8,1,5,0
+LeanLean October,compression_percent,all,insufficient within-side support,1,5,0,32
+LeanLean October,declarations,all,insufficient within-side support,1,5,0,32
+LeanLean October,edges,all,insufficient within-side support,1,5,0,32
+LeanLean October,edge_per_declaration,all,insufficient within-side support,1,5,0,32
+LeanLean October,depth,all,insufficient within-side support,1,5,0,32
+LeanLean October,width,all,insufficient within-side support,1,5,0,32
+LeanLean October,canonical_peak,all,insufficient within-side support,1,5,0,32
+LeanLean October,canonical_area,all,insufficient within-side support,1,5,0,32
+LeanLean October,alternate_area,all,insufficient within-side support,1,5,0,32
+LeanLean October,multiply_used,all,insufficient within-side support,1,5,0,32
+LeanLean October,reused_share,all,insufficient within-side support,1,5,0,32
+LeanLean October,width_per_component,all,insufficient within-side support,1,5,0,32
+LeanLean October,depth_per_component,all,insufficient within-side support,1,5,0,32
+LeanLean October,lemmas_added,all,insufficient within-side support,1,5,0,32
+LeanLean October,lemmas_removed,all,insufficient within-side support,1,5,0,32
+LeanLean October,definitions_added,all,insufficient within-side support,1,5,0,32
+LeanLean October,definitions_removed,all,insufficient within-side support,1,5,0,32
+LeanLean October,types_added,all,insufficient within-side support,1,5,0,32
+LeanLean October,types_removed,all,insufficient within-side support,1,5,0,32
+LeanLean original nominal,score,all,insufficient within-side support,0,5,0,64
+LeanLean original nominal,heartbeat,all,insufficient within-side support,0,5,0,64
+LeanLean original nominal,deleted,all,insufficient within-side support,0,5,0,64
+LeanLean original nominal,added,all,insufficient within-side support,0,5,0,64
+LeanLean original nominal,automation,all,insufficient within-side support,0,5,0,64
+LeanLean original nominal,proof_simplification,all,insufficient within-side support,0,5,0,64
+LeanLean original nominal,structural_diff,all,insufficient within-side support,0,5,0,64
+LeanLean original nominal,score,all,insufficient within-side support,1,4,0,64
+LeanLean original nominal,heartbeat,all,insufficient within-side support,1,4,0,64
+LeanLean original nominal,deleted,all,insufficient within-side support,1,4,0,64
+LeanLean original nominal,added,all,insufficient within-side support,1,4,0,64
+LeanLean original nominal,automation,all,insufficient within-side support,1,4,0,64
+LeanLean original nominal,proof_simplification,all,insufficient within-side support,1,4,0,64
+LeanLean original nominal,structural_diff,all,insufficient within-side support,1,4,0,64
+LP research,tokens,all,insufficient within-side support,3,1,24,0
+LP research,nodes,all,insufficient within-side support,3,1,21,0
+LP research,depth,all,insufficient within-side support,3,1,21,0
+LP research,width,all,insufficient within-side support,3,1,21,0
+LP research,peak,all,insufficient within-side support,3,1,21,0
+LP research,area,all,insufficient within-side support,3,1,21,0
+LP research,min_peak,all,insufficient within-side support,3,1,19,0
+LP research,min_area,all,insufficient within-side support,3,1,19,0
+LP research,generalized,all,insufficient within-side support,3,1,21,0
+LP research,generalized_per_node,all,insufficient within-side support,3,1,14,0
+LP research,adopted,all,insufficient within-side support,3,1,21,0
+LP research,adopted_per_node,all,insufficient within-side support,3,1,14,0
+LP research,multi_use,all,insufficient within-side support,3,1,21,0
+LP research,multi_use_per_node,all,insufficient within-side support,3,1,14,0
+LP research,multi_site,all,insufficient within-side support,3,1,21,0
+LP research,multi_site_per_node,all,insufficient within-side support,3,1,14,0
+LP research,uses,all,insufficient within-side support,3,1,21,0
+LP research,uses_per_node,all,insufficient within-side support,3,1,14,0
+LP research,first_use_delay_tokens,all,insufficient within-side support,3,1,14,0
+LP research,last_use_delay_tokens,all,insufficient within-side support,3,1,14,0
+LP research,intervening_claims_to_last_use,all,insufficient within-side support,3,1,14,0
+LP research,width_per_node,all,insufficient within-side support,3,1,14,0
+LP research,area_per_node,all,insufficient within-side support,3,1,14,0
+LP research,area_saving,all,insufficient within-side support,3,1,19,0
+LP research,peak_saving,all,insufficient within-side support,3,1,19,0
+First Proof expert human distance,distance_words,all,insufficient within-side support,3,3,1,3
+First Proof expert human distance,distance_lemma_labels,all,insufficient within-side support,3,3,1,3
+First Proof expert human distance,distance_words,all,insufficient within-side support,3,1,2,0
+First Proof expert human distance,distance_lemma_labels,all,insufficient within-side support,3,1,2,0
+LeanNumBench,log_have,all,insufficient within-side support,4,1,150,0
+LeanNumBench,log_tokens,all,insufficient within-side support,4,1,150,0
+AdvancedMathBench,log_words,all,insufficient within-side support,2,1,44,0
+AdvancedMathBench,log_steps,all,insufficient within-side support,2,1,44,0
+ProofBench,length_model_solution,all,insufficient within-side support,2,1,9,0
+ProofBench,human_distance,all,insufficient within-side support,2,1,9,0
+ArXivLean all,top_width,common models no_arxiv,insufficient within-side support,1,2,0,5
+ArXivLean all,top_depth,common models no_arxiv,insufficient within-side support,1,2,0,5
+ArXivLean all,kernel_log_expansion,common models no_arxiv,insufficient within-side support,1,2,0,5
+ArXivLean all,tree,common models no_arxiv,insufficient within-side support,1,2,0,5
+ArXivLean all,area,common models no_arxiv,insufficient within-side support,1,2,0,5
+ArXivLean all,top_width,edition march,insufficient within-side support,1,3,0,5
+ArXivLean all,top_depth,edition march,insufficient within-side support,1,3,0,5
+ArXivLean all,kernel_log_expansion,edition march,insufficient within-side support,1,3,0,5
+ArXivLean all,tree,edition march,insufficient within-side support,1,3,0,5
+ArXivLean all,area,edition march,insufficient within-side support,1,3,0,5
+ArXivLean all,top_width,Google-held-out hard,insufficient within-side support,0,10,0,23
+ArXivLean all,top_depth,Google-held-out hard,insufficient within-side support,0,10,0,23
+ArXivLean all,kernel_log_expansion,Google-held-out hard,insufficient within-side support,0,10,0,23
+ArXivLean all,tree,Google-held-out hard,insufficient within-side support,0,10,0,23
+ArXivLean all,area,Google-held-out hard,insufficient within-side support,0,10,0,23

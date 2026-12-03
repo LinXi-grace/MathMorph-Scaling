@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-02",
+  "sources": {
+    "1stproof_batch-3.tree": "5908aab1a1067d0e858294950537d0c471d7bb7f",
+    "1stproof_batch-2.tree": "274625a22e4748d5f9264ba3614353461520bd20",
+    "openai_math.tree": "3344da59991ed94f9ba711217b29c1d760badfa6",
+    "lp-bench_lp-bench.tree": "4eb96eb41fa762e44f7015c328e27d5a9df99239",
+    "1stproof_batch-1.tree": "11a4d2cbe41d9ca1a21ec7b99b025a529d206ea4",
+    "horizon.tree": "4ef0b61a8a6d4c5ded661fab7c2e896af84abe6e",
+    "lemma.tree": "be5acce955e71e7b23104a21b5c42495eb7c03f0"
+  },
+  "hf_outputs": {
+    "MathArena/arxivmath-1225_outputs": "6e427c4860254adc93ee95ebd37dc2b6c6028b4a",
+    "MathArena/arxivmath-0526_outputs": "0135ad445cc6d27de16e3830ceebe8d15d25681c",
+    "MathArena/arxivmath-0126_outputs": "306b8e8d1e91c40beb6b2b003adb89e7951bd204",
+    "MathArena/arxivmath-0426_outputs": "92ae00ec1efbad974ce80a2cd1da43de7d0d1794",
+    "MathArena/arxivmath-0226_outputs": "92e08f2fb94f5fd7fdbf02b335f5ce6ff9a589a8",
+    "MathArena/arxivmath-0626_outputs": "495c9bbb7e3c84b98925e3da6e1be081adfa636b",
+    "MathArena/arxivmath-0326_outputs": "69bc5be7b2280c8521854515a981ed074aaa7b40",
+    "MathArena/arxivmath-0826_outputs": "abee8f419908493ffff061bebfe8e9c34c151440",
+    "MathArena/arxivmath-1026_outputs": "810dccf6ca4c639e5e37dcff7a23f7997bc1448b",
+    "MathArena/arxivmath-0926_outputs": "17dcbe7b355b7fcb56231a430f684d534f96959d",
+    "MathArena/arxivlean-0626_outputs": "ca0359c1b3e40a096492861fa456b3a0edb37b8f",
+    "MathArena/arxivlean-0326_outputs": "47c34bc76c06596e0010c5c15a93c23ca9f082ed",
+    "MathArena/arxivlean-0926_outputs": "1f0871bd4e193ccdc98bb5206be33f35ce84849e"
+  },
+  "LPBench_Zenodo_record": 24002743,
+  "eth_erdos_hajnal_repo_revision": "9b620a92886b3a7655b30ddcfe36e725e9596509",
+  "web": "Live MathArena table and HTML trace snapshots, 10555 clickable cells; HTML includes all run tabs. Activity directory fetched only for September Lean successes. Site did not supply a version per individual response.",
+  "set.mm": "58e397fb4323ed30244325a266f78e2271fa0956",
+  "ai-math-ept": "ed90b71112b4e4ad3cf6318b96a24e656fc3bd14"
+}

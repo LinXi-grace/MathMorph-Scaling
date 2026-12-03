@@ -1,0 +1,17 @@
+panel,metric,analysis,term,items,models,counts,effect,low,high
+ArXivLean,top_width,equally weighted editions,linear,58,21,"{'arxivlean--june': 13, 'arxivlean--march': 5, 'arxivlean--september': 40}",-0.09604371543036672,-0.19580104730505418,-0.02479422328864597
+ArXivLean,top_width,equally weighted editions,upper_minus_lower,58,21,"{'arxivlean--june': 13, 'arxivlean--march': 5, 'arxivlean--september': 40}",-0.3272269132567613,-0.47725772812919026,-0.07969702292470128
+ArXivLean,top_width,hard minus easy,linear,54,10,"{'easy': 31, 'hard': 23}",-0.0378263877691041,-0.28762644280692007,0.1476691170352286
+ArXivLean,top_depth,equally weighted editions,linear,58,21,"{'arxivlean--june': 13, 'arxivlean--march': 5, 'arxivlean--september': 40}",-0.041057715021073825,-0.08948121651200742,0.0010540440798707728
+ArXivLean,top_depth,equally weighted editions,upper_minus_lower,58,21,"{'arxivlean--june': 13, 'arxivlean--march': 5, 'arxivlean--september': 40}",-0.12604667127707328,-0.26334398793231,0.016913247773809616
+ArXivLean,top_depth,hard minus easy,linear,54,10,"{'easy': 31, 'hard': 23}",-0.02593902212673707,-0.1562415834888981,0.13036867129207788
+ArXivLean,area,equally weighted editions,linear,58,21,"{'arxivlean--june': 13, 'arxivlean--march': 5, 'arxivlean--september': 40}",-0.26075700108492256,-0.6650093830514742,-0.0023195395227900944
+ArXivLean,area,equally weighted editions,upper_minus_lower,58,21,"{'arxivlean--june': 13, 'arxivlean--march': 5, 'arxivlean--september': 40}",-0.4282928153339581,-1.3365237452716299,0.8143404643304945
+ArXivLean,area,hard minus easy,linear,54,10,"{'easy': 31, 'hard': 23}",-0.01318903719190917,-0.9559935105010869,1.0078807386906765
+ArXivLean,tree,equally weighted editions,linear,58,21,"{'arxivlean--june': 13, 'arxivlean--march': 5, 'arxivlean--september': 40}",-0.055149288680410885,-0.40570083068147156,0.2842331791630114
+ArXivLean,tree,equally weighted editions,upper_minus_lower,58,21,"{'arxivlean--june': 13, 'arxivlean--march': 5, 'arxivlean--september': 40}",0.5939922297264676,-0.6459938504144147,1.874753477337116
+ArXivLean,tree,hard minus easy,linear,54,10,"{'easy': 31, 'hard': 23}",0.1687067386063697,-1.4210437414326889,1.7360988660732706
+ArXivMath,log_words,equally weighted editions,linear,371,72,"{'arxiv--april': 38, 'arxiv--august': 56, 'arxiv--december': 16, 'arxiv--february': 30, 'arxiv--january': 21, 'arxiv--june': 46, 'arxiv--march': 27, 'arxiv--may': 38, 'arxiv--october': 46, 'arxiv--september': 53}",0.05337556749964717,0.025030871065091668,0.08341793323646753
+ArXivMath,log_words,equally weighted editions,upper_minus_lower,371,72,"{'arxiv--april': 38, 'arxiv--august': 56, 'arxiv--december': 16, 'arxiv--february': 30, 'arxiv--january': 21, 'arxiv--june': 46, 'arxiv--march': 27, 'arxiv--may': 38, 'arxiv--october': 46, 'arxiv--september': 53}",0.3815553104192746,0.22534222277065583,0.53760261414514
+ArXivMath,log_words,hard minus easy,linear,368,59,"{'easy': 158, 'hard': 210}",0.08399750459531757,0.04219252848858901,0.12843952145675105
+ArXivMath,log_words,hard minus easy,upper_minus_lower,368,59,"{'easy': 158, 'hard': 210}",0.2687018083346112,0.048120490385129444,0.46640651373810854

@@ -1,0 +1,189 @@
+item,model,compression_percent,width,width_per_component
+P22-linniks-constant-3.99,anthropic/opus_55_high | claude-opus-5.5 (high),53.00551869535561,134.0,0.4267515923566879
+P09-whitehead,gemini/gemini-4-carbon | gemini 4 carbon (high),12.91378776412585,2293.0,0.2673740671641791
+P02-zeta-density-39-over-17-lean,gemini/gemini-4-argon | gemini 4 argon (high),7.2573876450210415,10565.0,0.32349428947610154
+P25-normalizer-lean,anthropic/opus_55_high | claude-opus-5.5 (high),73.40419403157046,41.0,0.5
+P27-triangle-group-growth,gemini/gemini-4-carbon | gemini 4 carbon (high),68.47893193394042,21.0,0.3684210526315789
+P05-DOZZ,openai/gpt-61-sol | gpt-6.1 sol (max),15.713969732791346,3645.0,0.35391785610253423
+P14-ccdn-dimension-growth,"deepseek/deepseek_v41_flash_1017-dsh | deepseek-v4.1-flash-1017 (max, dsh)",2.288535416991031,1121.0,0.36875
+P23-cell-attachment-lean,openai/gpt-61-sol | gpt-6.1 sol (max),93.41715054701324,27.0,0.3
+P29-goldbach-lean,"deepseek/deepseek_v41_flash_1017-dsh | deepseek-v4.1-flash-1017 (max, dsh)",21.51077513257362,54.0,0.5806451612903226
+P07-PottsDiscontinuity-lean,gemini/gemini-4-carbon | gemini 4 carbon (high),27.039808332708922,1601.0,0.3290176736539252
+P32-galvin-dinitz,gemini/gemini-4-carbon | gemini 4 carbon (high),86.49784997611084,2.0,0.5
+P25-normalizer-lean,moonshot/k31 | kimi k3.1 pro (max),20.892383915197602,99.0,0.5129533678756477
+P30-alcs,gemini/gemini-4-argon | gemini 4 argon (high),60.470494944822576,13.0,0.7222222222222222
+P22-linniks-constant-3.99,moonshot/k31 | kimi k3.1 pro (max),7.196626774973646,199.0,0.4392935982339956
+P26-hk-heterogeneous-lean,gemini/gemini-4-carbon | gemini 4 carbon (high),67.62691087395443,66.0,0.3188405797101449
+P04-LinearTimeTriangulation-ChazelleAlgorithm-Lean4,"deepseek/deepseek_v41_flash_1017-dsh | deepseek-v4.1-flash-1017 (max, dsh)",1.9325518677985078,10895.0,0.4746656210517144
+P08-vaught-conjecture-palomar,gemini/gemini-4-argon | gemini 4 argon (high),35.76185713574059,3116.0,0.411461772085039
+P06-hypoelliptic-aleksandrov,gemini/gemini-4-carbon | gemini 4 carbon (high),33.95723099049998,3034.0,0.382067749653696
+P32-galvin-dinitz,openai/gpt-61-sol | gpt-6.1 sol (max),85.36072623029145,3.0,0.42857142857142855
+P29-goldbach-lean,gemini/gemini-4-argon | gemini 4 argon (high),74.8392192259957,46.0,0.7076923076923077
+P11-ccv-palomar,gemini/gemini-4-argon | gemini 4 argon (high),16.304383462837283,1350.0,0.34974093264248707
+P02-zeta-density-39-over-17-lean,gemini/gemini-4-carbon | gemini 4 carbon (high),7.808328102113413,19467.0,0.4669801137045122
+P14-ccdn-dimension-growth,openai/gpt-61-sol | gpt-6.1 sol (max),19.248970783652748,1045.0,0.3748206599713056
+P01-DedekindZetaZeroFree,gemini/gemini-4-argon | gemini 4 argon (high),0.0003680414673315949,15795.0,0.3504004259378397
+P28-semigroup-betti,gemini/gemini-4-argon | gemini 4 argon (high),75.55343607248632,20.0,0.29850746268656714
+P20-palomar-p046-critical-window-shape-law,gemini/gemini-4-argon | gemini 4 argon (high),32.98291591952551,186.0,0.31155778894472363
+P24-bergman-weak-type,gemini/gemini-4-carbon | gemini 4 carbon (high),56.515871995887416,54.0,0.432
+P02-zeta-density-39-over-17-lean,anthropic/opus_55_high | claude-opus-5.5 (high),9.821452651647252,37623.0,0.6230417646474349
+P09-whitehead,gemini/gemini-4-argon | gemini 4 argon (high),13.360671371352279,2175.0,0.25760985431718586
+P28-semigroup-betti,moonshot/k31 | kimi k3.1 pro (max),16.786305908337933,65.0,0.2968036529680365
+P12-ImprovedExponents,gemini/gemini-4-argon | gemini 4 argon (high),17.95039086882858,4394.0,0.4923249299719888
+P24-bergman-weak-type,"deepseek/deepseek_v41_flash_1017-dsh | deepseek-v4.1-flash-1017 (max, dsh)",14.33491839095232,191.0,0.39139344262295084
+P15-gs_Lean_formalization,openai/gpt-61-sol | gpt-6.1 sol (max),68.17089232795522,478.0,0.33709449929478136
+P01-DedekindZetaZeroFree,"deepseek/deepseek_v41_flash_1017-dsh | deepseek-v4.1-flash-1017 (max, dsh)",4.735997389889702,15795.0,0.3504004259378397
+P21-radian-ramsey,"deepseek/deepseek_v41_flash_1017-dsh | deepseek-v4.1-flash-1017 (max, dsh)",3.9253641743136125,237.0,0.398989898989899
+P10-polya-neumann-simply-connected-formalization-Palomar-version-v2,openai/gpt-61-sol | gpt-6.1 sol (max),22.040600028100734,2098.0,0.41299212598425195
+P07-PottsDiscontinuity-lean,openai/gpt-61-sol | gpt-6.1 sol (max),24.18576020532529,2128.0,0.3220338983050847
+P11-ccv-palomar,"deepseek/deepseek_v41_flash_1017-dsh | deepseek-v4.1-flash-1017 (max, dsh)",3.318275279030664,1729.0,0.3239040839265643
+P22-linniks-constant-3.99,gemini/gemini-4-carbon | gemini 4 carbon (high),54.59167855149749,114.0,0.4541832669322709
+P04-LinearTimeTriangulation-ChazelleAlgorithm-Lean4,openai/gpt-61-sol | gpt-6.1 sol (max),12.831559904867069,10749.0,0.47513592361755735
+P28-semigroup-betti,anthropic/opus_55_high | claude-opus-5.5 (high),81.89347924300989,16.0,0.26229508196721313
+P05-DOZZ,anthropic/opus_55_high | claude-opus-5.5 (high),12.779265351617239,3619.0,0.3535215395135294
+P25-normalizer-lean,gemini/gemini-4-carbon | gemini 4 carbon (high),67.98882359718861,24.0,0.4
+P03-erdos-408,openai/gpt-61-sol | gpt-6.1 sol (max),10.080784237900472,12865.0,0.39859338207956374
+P05-DOZZ,"deepseek/deepseek_v41_flash_1017-dsh | deepseek-v4.1-flash-1017 (max, dsh)",1.2419552400280394,3706.0,0.35477694811411065
+P15-gs_Lean_formalization,"deepseek/deepseek_v41_flash_1017-dsh | deepseek-v4.1-flash-1017 (max, dsh)",22.745801778070465,783.0,0.3080251770259638
+P30-alcs,gemini/gemini-4-carbon | gemini 4 carbon (high),76.5875900350228,9.0,0.75
+P24-bergman-weak-type,gemini/gemini-4-argon | gemini 4 argon (high),41.49595167716232,81.0,0.44021739130434784
+P08-vaught-conjecture-palomar,"deepseek/deepseek_v41_flash_1017-dsh | deepseek-v4.1-flash-1017 (max, dsh)",21.785726602825708,2759.0,0.3408276714021001
+P28-semigroup-betti,"deepseek/deepseek_v41_flash_1017-dsh | deepseek-v4.1-flash-1017 (max, dsh)",15.651824707595,72.0,0.2868525896414343
+P25-normalizer-lean,"deepseek/deepseek_v41_flash_1017-dsh | deepseek-v4.1-flash-1017 (max, dsh)",17.199562161539347,93.0,0.45145631067961167
+P16-compact-albert-recognition,"deepseek/deepseek_v41_flash_1017-dsh | deepseek-v4.1-flash-1017 (max, dsh)",3.983826218445971,1332.0,0.38002853067047077
+P21-radian-ramsey,gemini/gemini-4-argon | gemini 4 argon (high),41.19794665719221,99.0,0.46261682242990654
+P13-MIPStarRE-QPBT,gemini/gemini-4-carbon | gemini 4 carbon (high),21.43197922891881,1080.0,0.3582089552238806
+P02-zeta-density-39-over-17-lean,"deepseek/deepseek_v41_flash_1017-dsh | deepseek-v4.1-flash-1017 (max, dsh)",0.7623631164120807,20192.0,0.46222873363245126
+P06-hypoelliptic-aleksandrov,openai/gpt-61-sol | gpt-6.1 sol (max),17.30657431588509,4259.0,0.3547688463140358
+P29-goldbach-lean,anthropic/opus_55_high | claude-opus-5.5 (high),83.3803452555568,26.0,0.5909090909090909
+P08-vaught-conjecture-palomar,moonshot/k31 | kimi k3.1 pro (max),28.6529404776959,2306.0,0.3291464459035113
+P31-kkp-connected-spectral-counterexamples,gemini/gemini-4-argon | gemini 4 argon (high),84.2287926316492,4.0,0.3333333333333333
+P26-hk-heterogeneous-lean,anthropic/opus_55_high | claude-opus-5.5 (high),63.80155754254399,68.0,0.33663366336633666
+P03-erdos-408,gemini/gemini-4-carbon | gemini 4 carbon (high),4.593141810972094,17087.0,0.4775039123630673
+P20-palomar-p046-critical-window-shape-law,anthropic/opus_55_high | claude-opus-5.5 (high),48.883721846735895,206.0,0.3264659270998415
+P18-lean-dual-analytic-ifs,gemini/gemini-4-argon | gemini 4 argon (high),46.29939204541578,202.0,0.3452991452991453
+P31-kkp-connected-spectral-counterexamples,anthropic/opus_55_high | claude-opus-5.5 (high),87.2388707201495,6.0,0.4
+P27-triangle-group-growth,gemini/gemini-4-argon | gemini 4 argon (high),60.3333847816021,49.0,0.4537037037037037
+P28-semigroup-betti,gemini/gemini-4-carbon | gemini 4 carbon (high),80.53310576778274,3.0,0.6
+P13-MIPStarRE-QPBT,openai/gpt-61-sol | gpt-6.1 sol (max),11.960613958876339,1338.0,0.3350864012021037
+P10-polya-neumann-simply-connected-formalization-Palomar-version-v2,gemini/gemini-4-carbon | gemini 4 carbon (high),15.679656064724618,1421.0,0.37883231138363105
+P22-linniks-constant-3.99,gemini/gemini-4-argon | gemini 4 argon (high),36.65901903639859,121.0,0.44649446494464945
+P16-compact-albert-recognition,gemini/gemini-4-argon | gemini 4 argon (high),43.69718790696745,750.0,0.3711034141514102
+P09-whitehead,anthropic/opus_55_high | claude-opus-5.5 (high),25.578805534875993,2346.0,0.25754748051377757
+P17-lean4-adr11,openai/gpt-61-sol | gpt-6.1 sol (max),85.02174520209073,104.0,0.35986159169550175
+P18-lean-dual-analytic-ifs,"deepseek/deepseek_v41_flash_1017-dsh | deepseek-v4.1-flash-1017 (max, dsh)",6.028371213930416,350.0,0.37194473963868224
+P27-triangle-group-growth,anthropic/opus_55_high | claude-opus-5.5 (high),76.43154807840716,49.0,0.5212765957446809
+P31-kkp-connected-spectral-counterexamples,moonshot/k31 | kimi k3.1 pro (max),46.72628979510112,36.0,0.5070422535211268
+P20-palomar-p046-critical-window-shape-law,moonshot/k31 | kimi k3.1 pro (max),2.9892214624918716,243.0,0.2920673076923077
+P26-hk-heterogeneous-lean,moonshot/k31 | kimi k3.1 pro (max),30.545139890395156,68.0,0.2698412698412698
+P18-lean-dual-analytic-ifs,gemini/gemini-4-carbon | gemini 4 carbon (high),50.13203054101817,159.0,0.3646788990825688
+P29-goldbach-lean,moonshot/k31 | kimi k3.1 pro (max),26.858851404716237,83.0,0.5804195804195804
+P19-omega_le_nine_quarters_all_rings,openai/gpt-61-sol | gpt-6.1 sol (max),76.96017970467246,113.0,0.30294906166219837
+P08-vaught-conjecture-palomar,anthropic/opus_55_high | claude-opus-5.5 (high),32.39162173658133,2314.0,0.3294888224405525
+P27-triangle-group-growth,moonshot/k31 | kimi k3.1 pro (max),25.22379996913104,79.0,0.3640552995391705
+P09-whitehead,moonshot/k31 | kimi k3.1 pro (max),4.089118312383741,2512.0,0.26356101143636557
+P25-normalizer-lean,openai/gpt-61-sol | gpt-6.1 sol (max),82.33667473211199,65.0,0.6701030927835051
+P05-DOZZ,gemini/gemini-4-carbon | gemini 4 carbon (high),14.416617495427577,2747.0,0.36144736842105263
+P26-hk-heterogeneous-lean,openai/gpt-61-sol | gpt-6.1 sol (max),78.11869051052783,122.0,0.5083333333333333
+P14-ccdn-dimension-growth,moonshot/k31 | kimi k3.1 pro (max),2.347192601953067,1111.0,0.36873547958845004
+P30-alcs,openai/gpt-61-sol | gpt-6.1 sol (max),80.17577479680169,17.0,0.4722222222222222
+P12-ImprovedExponents,anthropic/opus_55_high | claude-opus-5.5 (high),18.51796807656868,5081.0,0.49411650296606047
+P19-omega_le_nine_quarters_all_rings,anthropic/opus_55_high | claude-opus-5.5 (high),69.60455325335741,128.0,0.3395225464190981
+P08-vaught-conjecture-palomar,openai/gpt-61-sol | gpt-6.1 sol (max),40.539965742007425,4648.0,0.4965811965811966
+P32-galvin-dinitz,"deepseek/deepseek_v41_flash_1017-dsh | deepseek-v4.1-flash-1017 (max, dsh)",18.767319636884853,23.0,0.3484848484848485
+P32-galvin-dinitz,gemini/gemini-4-argon | gemini 4 argon (high),69.56521739130434,6.0,0.46153846153846156
+P29-goldbach-lean,openai/gpt-61-sol | gpt-6.1 sol (max),90.2403249464064,46.0,0.6764705882352942
+P11-ccv-palomar,openai/gpt-61-sol | gpt-6.1 sol (max),12.534717831265485,1675.0,0.32008408178864894
+P14-ccdn-dimension-growth,gemini/gemini-4-argon | gemini 4 argon (high),25.858585492847084,712.0,0.39035087719298245
+P01-DedekindZetaZeroFree,openai/gpt-61-sol | gpt-6.1 sol (max),13.28280555026427,16458.0,0.36431654676258995
+P03-erdos-408,anthropic/opus_55_high | claude-opus-5.5 (high),4.888883783838112,13066.0,0.4007975460122699
+P32-galvin-dinitz,anthropic/opus_55_high | claude-opus-5.5 (high),83.03870043000478,1.0,0.3333333333333333
+P28-semigroup-betti,openai/gpt-61-sol | gpt-6.1 sol (max),86.9986446463531,22.0,0.3333333333333333
+P19-omega_le_nine_quarters_all_rings,moonshot/k31 | kimi k3.1 pro (max),10.089783431063827,402.0,0.3380992430613961
+P14-ccdn-dimension-growth,gemini/gemini-4-carbon | gemini 4 carbon (high),32.33115239643567,699.0,0.383013698630137
+P12-ImprovedExponents,moonshot/k31 | kimi k3.1 pro (max),7.9795202568141965,4946.0,0.49583959899749375
+P02-zeta-density-39-over-17-lean,openai/gpt-61-sol | gpt-6.1 sol (max),7.112413103624654,11928.0,0.3446502354878789
+P14-ccdn-dimension-growth,anthropic/opus_55_high | claude-opus-5.5 (high),24.150647582563607,1019.0,0.40436507936507937
+P05-DOZZ,gemini/gemini-4-argon | gemini 4 argon (high),11.834308850622564,2889.0,0.36755725190839694
+P12-ImprovedExponents,"deepseek/deepseek_v41_flash_1017-dsh | deepseek-v4.1-flash-1017 (max, dsh)",3.7645275391611923,5382.0,0.49567139436360286
+P23-cell-attachment-lean,gemini/gemini-4-carbon | gemini 4 carbon (high),92.75799337104692,17.0,0.32075471698113206
+P32-galvin-dinitz,moonshot/k31 | kimi k3.1 pro (max),30.07166746297181,23.0,0.359375
+P03-erdos-408,moonshot/k31 | kimi k3.1 pro (max),0.880669119005434,18840.0,0.4887413095361627
+P23-cell-attachment-lean,gemini/gemini-4-argon | gemini 4 argon (high),86.57512398135918,41.0,0.2867132867132867
+P11-ccv-palomar,gemini/gemini-4-carbon | gemini 4 carbon (high),25.220016205557663,1072.0,0.3313755795981453
+P18-lean-dual-analytic-ifs,moonshot/k31 | kimi k3.1 pro (max),3.4826040380193373,345.0,0.3689839572192513
+P15-gs_Lean_formalization,gemini/gemini-4-argon | gemini 4 argon (high),56.212709911096475,579.0,0.3737895416397676
+P16-compact-albert-recognition,anthropic/opus_55_high | claude-opus-5.5 (high),30.152645059435983,1130.0,0.3651050080775444
+P07-PottsDiscontinuity-lean,gemini/gemini-4-argon | gemini 4 argon (high),16.63677397998913,2094.0,0.332486503651953
+P10-polya-neumann-simply-connected-formalization-Palomar-version-v2,gemini/gemini-4-argon | gemini 4 argon (high),20.34493097065907,2669.0,0.5142581888246628
+P04-LinearTimeTriangulation-ChazelleAlgorithm-Lean4,gemini/gemini-4-argon | gemini 4 argon (high),1.5890214072141626,10672.0,0.4721497146396496
+P20-palomar-p046-critical-window-shape-law,openai/gpt-61-sol | gpt-6.1 sol (max),59.8790123943329,171.0,0.3320388349514563
+P15-gs_Lean_formalization,gemini/gemini-4-carbon | gemini 4 carbon (high),55.7352650642081,459.0,0.3438202247191011
+P18-lean-dual-analytic-ifs,anthropic/opus_55_high | claude-opus-5.5 (high),44.77984674904645,851.0,0.6602017067494181
+P09-whitehead,openai/gpt-61-sol | gpt-6.1 sol (max),20.37422144015882,2397.0,0.2605151613955005
+P22-linniks-constant-3.99,"deepseek/deepseek_v41_flash_1017-dsh | deepseek-v4.1-flash-1017 (max, dsh)",6.667080052086563,265.0,0.5066921606118547
+P12-ImprovedExponents,openai/gpt-61-sol | gpt-6.1 sol (max),27.48357756442648,3517.0,0.4346805092077617
+P16-compact-albert-recognition,gemini/gemini-4-carbon | gemini 4 carbon (high),61.58993335309537,413.0,0.36291739894551844
+P07-PottsDiscontinuity-lean,"deepseek/deepseek_v41_flash_1017-dsh | deepseek-v4.1-flash-1017 (max, dsh)",0.36260097673681885,2257.0,0.3304055043185478
+P16-compact-albert-recognition,moonshot/k31 | kimi k3.1 pro (max),5.8160332268626,1246.0,0.36853002070393376
+P15-gs_Lean_formalization,moonshot/k31 | kimi k3.1 pro (max),23.640434639446823,807.0,0.30919540229885056
+P27-triangle-group-growth,"deepseek/deepseek_v41_flash_1017-dsh | deepseek-v4.1-flash-1017 (max, dsh)",14.647322117610742,64.0,0.30917874396135264
+P30-alcs,moonshot/k31 | kimi k3.1 pro (max),25.692195863345006,34.0,0.2786885245901639
+P20-palomar-p046-critical-window-shape-law,gemini/gemini-4-carbon | gemini 4 carbon (high),43.40479615361879,154.0,0.3092369477911647
+P21-radian-ramsey,openai/gpt-61-sol | gpt-6.1 sol (max),45.79836565673891,120.0,0.39344262295081966
+P10-polya-neumann-simply-connected-formalization-Palomar-version-v2,moonshot/k31 | kimi k3.1 pro (max),2.8107371353404336,1903.0,0.3871033360455655
+P06-hypoelliptic-aleksandrov,"deepseek/deepseek_v41_flash_1017-dsh | deepseek-v4.1-flash-1017 (max, dsh)",2.0735778358124217,4682.0,0.3712337456390739
+P23-cell-attachment-lean,moonshot/k31 | kimi k3.1 pro (max),9.942183567174222,311.0,0.33049946865037194
+P07-PottsDiscontinuity-lean,moonshot/k31 | kimi k3.1 pro (max),1.8747504332147427,2136.0,0.3212513159873665
+P06-hypoelliptic-aleksandrov,gemini/gemini-4-argon | gemini 4 argon (high),10.27020173346959,3916.0,0.3916
+P09-whitehead,"deepseek/deepseek_v41_flash_1017-dsh | deepseek-v4.1-flash-1017 (max, dsh)",2.9292512905071586,2574.0,0.26634933774834435
+P11-ccv-palomar,moonshot/k31 | kimi k3.1 pro (max),1.9160964277517833,1687.0,0.321272138640259
+P23-cell-attachment-lean,"deepseek/deepseek_v41_flash_1017-dsh | deepseek-v4.1-flash-1017 (max, dsh)",4.979191068357964,284.0,0.30603448275862066
+P23-cell-attachment-lean,anthropic/opus_55_high | claude-opus-5.5 (high),93.22650584394547,85.0,0.6159420289855072
+P10-polya-neumann-simply-connected-formalization-Palomar-version-v2,anthropic/opus_55_high | claude-opus-5.5 (high),17.475779712376823,1988.0,0.3972027972027972
+P03-erdos-408,gemini/gemini-4-argon | gemini 4 argon (high),0.014645114418545884,18850.0,0.48901341219809585
+P08-vaught-conjecture-palomar,gemini/gemini-4-carbon | gemini 4 carbon (high),43.137767712416796,1812.0,0.3264864864864865
+P30-alcs,anthropic/opus_55_high | claude-opus-5.5 (high),79.85858719355052,42.0,0.875
+P31-kkp-connected-spectral-counterexamples,"deepseek/deepseek_v41_flash_1017-dsh | deepseek-v4.1-flash-1017 (max, dsh)",47.70072749115664,27.0,0.4576271186440678
+P15-gs_Lean_formalization,anthropic/opus_55_high | claude-opus-5.5 (high),65.31247942048074,469.0,0.33098094565984476
+P24-bergman-weak-type,openai/gpt-61-sol | gpt-6.1 sol (max),67.21501092404576,117.0,0.5318181818181819
+P31-kkp-connected-spectral-counterexamples,gemini/gemini-4-carbon | gemini 4 carbon (high),88.06647533871721,4.0,0.3076923076923077
+P11-ccv-palomar,anthropic/opus_55_high | claude-opus-5.5 (high),39.02085177535163,24445.0,0.8732540277926625
+P21-radian-ramsey,gemini/gemini-4-carbon | gemini 4 carbon (high),39.878465628560576,75.0,0.4076086956521739
+P07-PottsDiscontinuity-lean,anthropic/opus_55_high | claude-opus-5.5 (high),28.68493361167835,2053.0,0.3224945020420987
+P17-lean4-adr11,gemini/gemini-4-carbon | gemini 4 carbon (high),68.9690551239448,116.0,0.4312267657992565
+P17-lean4-adr11,"deepseek/deepseek_v41_flash_1017-dsh | deepseek-v4.1-flash-1017 (max, dsh)",13.947138924196738,438.0,0.3855633802816901
+P06-hypoelliptic-aleksandrov,anthropic/opus_55_high | claude-opus-5.5 (high),14.322622156617841,4523.0,0.3671564250344996
+P01-DedekindZetaZeroFree,anthropic/opus_55_high | claude-opus-5.5 (high),13.902915634451267,15523.0,0.34910603845721355
+P13-MIPStarRE-QPBT,anthropic/opus_55_high | claude-opus-5.5 (high),24.849632304321116,1292.0,0.3372487601148525
+P26-hk-heterogeneous-lean,"deepseek/deepseek_v41_flash_1017-dsh | deepseek-v4.1-flash-1017 (max, dsh)",28.179982693971734,111.0,0.2991913746630728
+P24-bergman-weak-type,moonshot/k31 | kimi k3.1 pro (max),15.909266161161804,141.0,0.36061381074168797
+P13-MIPStarRE-QPBT,"deepseek/deepseek_v41_flash_1017-dsh | deepseek-v4.1-flash-1017 (max, dsh)",3.569820328808492,1447.0,0.3423231606340194
+P19-omega_le_nine_quarters_all_rings,"deepseek/deepseek_v41_flash_1017-dsh | deepseek-v4.1-flash-1017 (max, dsh)",1.1906812653744652,487.0,0.3453900709219858
+P19-omega_le_nine_quarters_all_rings,gemini/gemini-4-argon | gemini 4 argon (high),52.33485154382024,186.0,0.3502824858757062
+P19-omega_le_nine_quarters_all_rings,gemini/gemini-4-carbon | gemini 4 carbon (high),69.90566882799203,76.0,0.30278884462151395
+P17-lean4-adr11,moonshot/k31 | kimi k3.1 pro (max),7.497677281821239,436.0,0.39138240574506283
+P29-goldbach-lean,gemini/gemini-4-carbon | gemini 4 carbon (high),79.73033961412614,52.0,0.7428571428571429
+P10-polya-neumann-simply-connected-formalization-Palomar-version-v2,"deepseek/deepseek_v41_flash_1017-dsh | deepseek-v4.1-flash-1017 (max, dsh)",0.011505812094599902,1994.0,0.39469517022961204
+P12-ImprovedExponents,gemini/gemini-4-carbon | gemini 4 carbon (high),18.72826442350563,4398.0,0.4923318034255009
+P25-normalizer-lean,gemini/gemini-4-argon | gemini 4 argon (high),65.56918999884779,43.0,0.48314606741573035
+P04-LinearTimeTriangulation-ChazelleAlgorithm-Lean4,anthropic/opus_55_high | claude-opus-5.5 (high),27.265370769741015,,
+P03-erdos-408,"deepseek/deepseek_v41_flash_1017-dsh | deepseek-v4.1-flash-1017 (max, dsh)",1.0830205692067805,18574.0,0.485658255981174
+P21-radian-ramsey,anthropic/opus_55_high | claude-opus-5.5 (high),64.32133099739045,222.0,0.6288951841359773
+P26-hk-heterogeneous-lean,gemini/gemini-4-argon | gemini 4 argon (high),68.82391116238823,198.0,0.5981873111782477
+P24-bergman-weak-type,anthropic/opus_55_high | claude-opus-5.5 (high),63.04845135586685,386.0,0.7214953271028037
+P31-kkp-connected-spectral-counterexamples,openai/gpt-61-sol | gpt-6.1 sol (max),85.99746379229794,7.0,0.4375
+P18-lean-dual-analytic-ifs,openai/gpt-61-sol | gpt-6.1 sol (max),66.62117810817634,173.0,0.3728448275862069
+P01-DedekindZetaZeroFree,moonshot/k31 | kimi k3.1 pro (max),6.9841140371513,15791.0,0.35077859475309325
+P06-hypoelliptic-aleksandrov,moonshot/k31 | kimi k3.1 pro (max),2.348321410998827,4468.0,0.36334065219159145
+P27-triangle-group-growth,openai/gpt-61-sol | gpt-6.1 sol (max),83.02207130730051,69.0,0.6388888888888888
+P13-MIPStarRE-QPBT,moonshot/k31 | kimi k3.1 pro (max),3.354040802251205,1382.0,0.34106614017769005
+P21-radian-ramsey,moonshot/k31 | kimi k3.1 pro (max),5.30365215686755,227.0,0.3989455184534271
+P13-MIPStarRE-QPBT,gemini/gemini-4-argon | gemini 4 argon (high),15.212540322648145,1250.0,0.3371998920960345
+P04-LinearTimeTriangulation-ChazelleAlgorithm-Lean4,moonshot/k31 | kimi k3.1 pro (max),1.6914006293487258,10943.0,0.47609310419839024
+P16-compact-albert-recognition,openai/gpt-61-sol | gpt-6.1 sol (max),64.61951978257322,629.0,0.3475138121546961
+P22-linniks-constant-3.99,openai/gpt-61-sol | gpt-6.1 sol (max),59.88466546784895,173.0,0.5457413249211357
+P30-alcs,"deepseek/deepseek_v41_flash_1017-dsh | deepseek-v4.1-flash-1017 (max, dsh)",16.526795744399656,39.0,0.31451612903225806
+P20-palomar-p046-critical-window-shape-law,"deepseek/deepseek_v41_flash_1017-dsh | deepseek-v4.1-flash-1017 (max, dsh)",5.130150347790104,243.0,0.29066985645933013
+P17-lean4-adr11,gemini/gemini-4-argon | gemini 4 argon (high),61.73642421098831,156.0,0.3466666666666667
+P17-lean4-adr11,anthropic/opus_55_high | claude-opus-5.5 (high),59.720361831042915,225.0,0.3548895899053628

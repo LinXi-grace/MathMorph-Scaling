@@ -1,0 +1,219 @@
+corpus,layer,unit,metric,available,input_rows,missing
+Claude ETH entry,named have,matched proof body observation,width,2,2,0
+Claude ETH entry,named have,matched proof body observation,depth,2,2,0
+Claude ETH entry,named have,matched proof body observation,area,2,2,0
+Claude ETH entry,named have,matched proof body observation,peak,2,2,0
+Claude ETH entry,named have,matched proof body observation,min_area,2,2,0
+Claude ETH entry,named have,matched proof body observation,min_peak,2,2,0
+Claude ETH entry,named have,matched proof body observation,area_saving,2,2,0
+Claude ETH entry,named have,matched proof body observation,width_per_node,0,2,2
+Claude ETH entry,named have,matched proof body observation,area_per_node,0,2,2
+Claude ETH entry,named have,matched proof body observation,generalized_per_node,0,2,2
+Claude ETH entry,named have,matched proof body observation,adopted_per_node,0,2,2
+Claude ETH entry,named have,matched proof body observation,multi_site_per_node,0,2,2
+Claude ETH entry,named have,matched proof body observation,last_use_delay_tokens,0,2,2
+Cogentic-path,named have,matched proof body observation,width,968,1024,56
+Cogentic-path,named have,matched proof body observation,depth,968,1024,56
+Cogentic-path,named have,matched proof body observation,area,968,1024,56
+Cogentic-path,named have,matched proof body observation,peak,968,1024,56
+Cogentic-path,named have,matched proof body observation,min_area,805,1024,219
+Cogentic-path,named have,matched proof body observation,min_peak,805,1024,219
+Cogentic-path,named have,matched proof body observation,area_saving,805,1024,219
+Cogentic-path,named have,matched proof body observation,width_per_node,644,1024,380
+Cogentic-path,named have,matched proof body observation,area_per_node,644,1024,380
+Cogentic-path,named have,matched proof body observation,generalized_per_node,644,1024,380
+Cogentic-path,named have,matched proof body observation,adopted_per_node,644,1024,380
+Cogentic-path,named have,matched proof body observation,multi_site_per_node,644,1024,380
+Cogentic-path,named have,matched proof body observation,last_use_delay_tokens,614,1024,410
+Erdos728,named have,matched proof body observation,width,50,55,5
+Erdos728,named have,matched proof body observation,depth,50,55,5
+Erdos728,named have,matched proof body observation,area,50,55,5
+Erdos728,named have,matched proof body observation,peak,50,55,5
+Erdos728,named have,matched proof body observation,min_area,50,55,5
+Erdos728,named have,matched proof body observation,min_peak,50,55,5
+Erdos728,named have,matched proof body observation,area_saving,50,55,5
+Erdos728,named have,matched proof body observation,width_per_node,30,55,25
+Erdos728,named have,matched proof body observation,area_per_node,30,55,25
+Erdos728,named have,matched proof body observation,generalized_per_node,30,55,25
+Erdos728,named have,matched proof body observation,adopted_per_node,30,55,25
+Erdos728,named have,matched proof body observation,multi_site_per_node,30,55,25
+Erdos728,named have,matched proof body observation,last_use_delay_tokens,27,55,28
+LPBench,named have,matched proof body observation,width,92,109,17
+LPBench,named have,matched proof body observation,depth,92,109,17
+LPBench,named have,matched proof body observation,area,92,109,17
+LPBench,named have,matched proof body observation,peak,92,109,17
+LPBench,named have,matched proof body observation,min_area,87,109,22
+LPBench,named have,matched proof body observation,min_peak,87,109,22
+LPBench,named have,matched proof body observation,area_saving,87,109,22
+LPBench,named have,matched proof body observation,width_per_node,60,109,49
+LPBench,named have,matched proof body observation,area_per_node,60,109,49
+LPBench,named have,matched proof body observation,generalized_per_node,60,109,49
+LPBench,named have,matched proof body observation,adopted_per_node,60,109,49
+LPBench,named have,matched proof body observation,multi_site_per_node,60,109,49
+LPBench,named have,matched proof body observation,last_use_delay_tokens,60,109,49
+OpenAI catalogue,named have,matched proof body observation,width,190,221,31
+OpenAI catalogue,named have,matched proof body observation,depth,190,221,31
+OpenAI catalogue,named have,matched proof body observation,area,190,221,31
+OpenAI catalogue,named have,matched proof body observation,peak,190,221,31
+OpenAI catalogue,named have,matched proof body observation,min_area,187,221,34
+OpenAI catalogue,named have,matched proof body observation,min_peak,187,221,34
+OpenAI catalogue,named have,matched proof body observation,area_saving,187,221,34
+OpenAI catalogue,named have,matched proof body observation,width_per_node,47,221,174
+OpenAI catalogue,named have,matched proof body observation,area_per_node,47,221,174
+OpenAI catalogue,named have,matched proof body observation,generalized_per_node,47,221,174
+OpenAI catalogue,named have,matched proof body observation,adopted_per_node,47,221,174
+OpenAI catalogue,named have,matched proof body observation,multi_site_per_node,47,221,174
+OpenAI catalogue,named have,matched proof body observation,last_use_delay_tokens,47,221,174
+arxivlean--june,named have,matched proof body observation,width,148,193,45
+arxivlean--june,named have,matched proof body observation,depth,148,193,45
+arxivlean--june,named have,matched proof body observation,area,148,193,45
+arxivlean--june,named have,matched proof body observation,peak,148,193,45
+arxivlean--june,named have,matched proof body observation,min_area,103,193,90
+arxivlean--june,named have,matched proof body observation,min_peak,103,193,90
+arxivlean--june,named have,matched proof body observation,area_saving,103,193,90
+arxivlean--june,named have,matched proof body observation,width_per_node,118,193,75
+arxivlean--june,named have,matched proof body observation,area_per_node,118,193,75
+arxivlean--june,named have,matched proof body observation,generalized_per_node,118,193,75
+arxivlean--june,named have,matched proof body observation,adopted_per_node,118,193,75
+arxivlean--june,named have,matched proof body observation,multi_site_per_node,118,193,75
+arxivlean--june,named have,matched proof body observation,last_use_delay_tokens,114,193,79
+arxivlean--march,named have,matched proof body observation,width,45,64,19
+arxivlean--march,named have,matched proof body observation,depth,45,64,19
+arxivlean--march,named have,matched proof body observation,area,45,64,19
+arxivlean--march,named have,matched proof body observation,peak,45,64,19
+arxivlean--march,named have,matched proof body observation,min_area,34,64,30
+arxivlean--march,named have,matched proof body observation,min_peak,34,64,30
+arxivlean--march,named have,matched proof body observation,area_saving,34,64,30
+arxivlean--march,named have,matched proof body observation,width_per_node,33,64,31
+arxivlean--march,named have,matched proof body observation,area_per_node,33,64,31
+arxivlean--march,named have,matched proof body observation,generalized_per_node,33,64,31
+arxivlean--march,named have,matched proof body observation,adopted_per_node,33,64,31
+arxivlean--march,named have,matched proof body observation,multi_site_per_node,33,64,31
+arxivlean--march,named have,matched proof body observation,last_use_delay_tokens,33,64,31
+arxivlean--september,named have,matched proof body observation,width,230,256,26
+arxivlean--september,named have,matched proof body observation,depth,230,256,26
+arxivlean--september,named have,matched proof body observation,area,230,256,26
+arxivlean--september,named have,matched proof body observation,peak,230,256,26
+arxivlean--september,named have,matched proof body observation,min_area,198,256,58
+arxivlean--september,named have,matched proof body observation,min_peak,198,256,58
+arxivlean--september,named have,matched proof body observation,area_saving,198,256,58
+arxivlean--september,named have,matched proof body observation,width_per_node,162,256,94
+arxivlean--september,named have,matched proof body observation,area_per_node,162,256,94
+arxivlean--september,named have,matched proof body observation,generalized_per_node,162,256,94
+arxivlean--september,named have,matched proof body observation,adopted_per_node,162,256,94
+arxivlean--september,named have,matched proof body observation,multi_site_per_node,162,256,94
+arxivlean--september,named have,matched proof body observation,last_use_delay_tokens,159,256,97
+original LeanLean protected entry,named have,matched proof body observation,width,3828,4454,626
+original LeanLean protected entry,named have,matched proof body observation,depth,3828,4454,626
+original LeanLean protected entry,named have,matched proof body observation,area,3828,4454,626
+original LeanLean protected entry,named have,matched proof body observation,peak,3828,4454,626
+original LeanLean protected entry,named have,matched proof body observation,min_area,3779,4454,675
+original LeanLean protected entry,named have,matched proof body observation,min_peak,3779,4454,675
+original LeanLean protected entry,named have,matched proof body observation,area_saving,3779,4454,675
+original LeanLean protected entry,named have,matched proof body observation,width_per_node,839,4454,3615
+original LeanLean protected entry,named have,matched proof body observation,area_per_node,839,4454,3615
+original LeanLean protected entry,named have,matched proof body observation,generalized_per_node,839,4454,3615
+original LeanLean protected entry,named have,matched proof body observation,adopted_per_node,839,4454,3615
+original LeanLean protected entry,named have,matched proof body observation,multi_site_per_node,839,4454,3615
+original LeanLean protected entry,named have,matched proof body observation,last_use_delay_tokens,798,4454,3656
+arxivlean--june,reachable declarations,successful submission,nodes,193,193,0
+arxivlean--june,reachable declarations,successful submission,width,193,193,0
+arxivlean--june,reachable declarations,successful submission,depth,193,193,0
+arxivlean--june,reachable declarations,successful submission,peak,193,193,0
+arxivlean--june,reachable declarations,successful submission,area,193,193,0
+arxivlean--june,reachable declarations,successful submission,min_area,131,193,62
+arxivlean--june,reachable declarations,successful submission,min_peak,131,193,62
+arxivlean--march,reachable declarations,successful submission,nodes,64,64,0
+arxivlean--march,reachable declarations,successful submission,width,64,64,0
+arxivlean--march,reachable declarations,successful submission,depth,64,64,0
+arxivlean--march,reachable declarations,successful submission,peak,64,64,0
+arxivlean--march,reachable declarations,successful submission,area,64,64,0
+arxivlean--march,reachable declarations,successful submission,min_area,50,64,14
+arxivlean--march,reachable declarations,successful submission,min_peak,50,64,14
+arxivlean--september,reachable declarations,successful submission,nodes,256,256,0
+arxivlean--september,reachable declarations,successful submission,width,256,256,0
+arxivlean--september,reachable declarations,successful submission,depth,256,256,0
+arxivlean--september,reachable declarations,successful submission,peak,256,256,0
+arxivlean--september,reachable declarations,successful submission,area,256,256,0
+arxivlean--september,reachable declarations,successful submission,min_area,17,256,239
+arxivlean--september,reachable declarations,successful submission,min_peak,17,256,239
+arxivlean--june,source expansion,successful submission,compression_log,193,193,0
+arxivlean--march,source expansion,successful submission,compression_log,64,64,0
+arxivlean--september,source expansion,successful submission,compression_log,256,256,0
+October,library,library graph,width,219,219,0
+October,library,library graph,depth,219,219,0
+October,library,library graph,canonical_peak,219,219,0
+October,library,library graph,canonical_area,219,219,0
+October,library,library graph,alternate_area,219,219,0
+October,library,library graph,multiply_used,219,219,0
+October,library,library graph,reused_share,219,219,0
+original visualization baseline,library,library graph,width,64,64,0
+original visualization baseline,library,library graph,depth,64,64,0
+original visualization baseline,library,library graph,canonical_peak,64,64,0
+original visualization baseline,library,library graph,canonical_area,64,64,0
+original visualization baseline,library,library graph,alternate_area,64,64,0
+original visualization baseline,library,library graph,multiply_used,64,64,0
+original visualization baseline,library,library graph,reused_share,64,64,0
+Cogentic,TeX,document,width,0,10,10
+Cogentic,TeX,document,depth,0,10,10
+Cogentic,TeX,document,area,0,10,10
+Cogentic,TeX,document,peak,0,10,10
+Cogentic,TeX,document,min_area,0,10,10
+Cogentic,TeX,document,min_peak,0,10,10
+Cogentic,PDF,document,linked_from_multiple_pages,10,10,0
+Cogentic,PDF,document,pdf_rementioned_twice,9,10,1
+First Proof 1,TeX,document,width,6,49,43
+First Proof 1,TeX,document,depth,6,49,43
+First Proof 1,TeX,document,area,4,49,45
+First Proof 1,TeX,document,peak,4,49,45
+First Proof 1,TeX,document,min_area,5,49,44
+First Proof 1,TeX,document,min_peak,5,49,44
+First Proof 1,PDF,document,linked_from_multiple_pages,14,49,35
+First Proof 1,PDF,document,pdf_rementioned_twice,44,49,5
+First Proof 2,TeX,document,width,24,50,26
+First Proof 2,TeX,document,depth,24,50,26
+First Proof 2,TeX,document,area,22,50,28
+First Proof 2,TeX,document,peak,22,50,28
+First Proof 2,TeX,document,min_area,24,50,26
+First Proof 2,TeX,document,min_peak,24,50,26
+First Proof 2,PDF,document,linked_from_multiple_pages,17,50,33
+First Proof 2,PDF,document,pdf_rementioned_twice,42,50,8
+First Proof 3,TeX,document,width,39,55,16
+First Proof 3,TeX,document,depth,39,55,16
+First Proof 3,TeX,document,area,35,55,20
+First Proof 3,TeX,document,peak,35,55,20
+First Proof 3,TeX,document,min_area,32,55,23
+First Proof 3,TeX,document,min_peak,32,55,23
+First Proof 3,PDF,document,linked_from_multiple_pages,48,55,7
+First Proof 3,PDF,document,pdf_rementioned_twice,53,55,2
+OpenAI,TeX,document,width,654,730,76
+OpenAI,TeX,document,depth,654,730,76
+OpenAI,TeX,document,area,553,730,177
+OpenAI,TeX,document,peak,553,730,177
+OpenAI,TeX,document,min_area,203,730,527
+OpenAI,TeX,document,min_peak,203,730,527
+OpenAI,PDF,document,linked_from_multiple_pages,729,730,1
+OpenAI,PDF,document,pdf_rementioned_twice,631,730,99
+original case,TeX,document,width,0,3,3
+original case,TeX,document,depth,0,3,3
+original case,TeX,document,area,0,3,3
+original case,TeX,document,peak,0,3,3
+original case,TeX,document,min_area,0,3,3
+original case,TeX,document,min_peak,0,3,3
+original case,PDF,document,linked_from_multiple_pages,3,3,0
+original case,PDF,document,pdf_rementioned_twice,3,3,0
+arxivlean--june,Lean 4.15 kernel replay,sampled submission,tree,0,26,26
+arxivlean--june,Lean 4.15 kernel replay,sampled submission,kernel_depth,0,26,26
+arxivlean--june,Lean 4.15 kernel replay,sampled submission,dag,0,26,26
+arxivlean--june,Lean 4.15 kernel replay,sampled submission,expanded_tree,0,26,26
+arxivlean--june,Lean 4.15 kernel replay,sampled submission,expanded_dag,0,26,26
+arxivlean--march,Lean 4.15 kernel replay,sampled submission,tree,3,17,14
+arxivlean--march,Lean 4.15 kernel replay,sampled submission,kernel_depth,3,17,14
+arxivlean--march,Lean 4.15 kernel replay,sampled submission,dag,3,17,14
+arxivlean--march,Lean 4.15 kernel replay,sampled submission,expanded_tree,3,17,14
+arxivlean--march,Lean 4.15 kernel replay,sampled submission,expanded_dag,3,17,14
+arxivlean--september,Lean 4.15 kernel replay,sampled submission,tree,0,23,23
+arxivlean--september,Lean 4.15 kernel replay,sampled submission,kernel_depth,0,23,23
+arxivlean--september,Lean 4.15 kernel replay,sampled submission,dag,0,23,23
+arxivlean--september,Lean 4.15 kernel replay,sampled submission,expanded_tree,0,23,23
+arxivlean--september,Lean 4.15 kernel replay,sampled submission,expanded_dag,0,23,23

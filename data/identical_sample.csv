@@ -1,0 +1,274 @@
+corpus,item,model,run,body,paper,wave
+arxivlean--june,june|20:tight_of_kl_bounded,gemini/gemini-31-pro | gemini 3.1 pro preview (high),1,7deae4b1a798338476aa4f19b8d62b5575ac6c5d4ff7882255f426a16bbdf799,2606.13230,june
+arxivlean--june,june|12:exists_sign_sequence_dense_partial_sums,gemini/gemini-37-flash | gemini 3.7 flash (high),1,f58ec06c0d2bc45b1053ba5ae4e4a3b99b7915a8a098f5f306a02668eb92d636,2606.06544,june
+arxivlean--june,june|20:tight_of_kl_bounded,gemini/gemini-37-flash | gemini 3.7 flash (high),1,3ccf82c1bf38779c51288226203c935547d165188b4eecdabb3f1cd787c5583e,2606.13230,june
+arxivlean--june,june|38:exists_regular_uniform_cover_time_counterexample,gemini/gemini-37-flash | gemini 3.7 flash (high),1,81186992f7923db9d440ec5a4a93254a45b1eb1fae345ed9c59b1ab4bc100786,2606.28216,june
+arxivlean--june,june|42:measure_complex_unit_distance_triangle,gemini/gemini-37-flash | gemini 3.7 flash (high),1,858d36b8190303bea112b97af58e946ec0cf8fd8fa85a0e0567dc32314e8649d,2606.29711,june
+arxivlean--june,june|5:collatz_fibonacci_count,gemini/gemini-37-flash | gemini 3.7 flash (high),1,7bbd0fd53015aa89079df1266539a6688b6e65e884dd45d5c029dabe68e0cbb2,2606.02621,june
+arxivlean--june,june|6:rows_hadamard_group_iff_character_table,gemini/gemini-37-flash | gemini 3.7 flash (high),1,3648c482157275f80a17f6a8cfc07eae058d65013045c0baaad2c8ea9b42f8bf,2606.02865,june
+arxivlean--june,june|9:directed_graph_pebbling_stronglyConnected_iff,gemini/gemini-37-flash | gemini 3.7 flash (high),1,72fcce57cc05f7f7946acff1e9bff820138c0fb8dcf52741672cf807af0cc57c,2606.04659,june
+arxivlean--june,june|0:sublevel_convex_of_hessian_posDef_on_superlevel,gemini/gemini-38-flash | gemini 3.8 flash (high),1,a05f97188d11cae678396d7075d5eadb7c3d99c0b3e79c9d843345de97f711f3,2606.00316,june
+arxivlean--june,june|20:tight_of_kl_bounded,gemini/gemini-38-flash | gemini 3.8 flash (high),1,798734e63d6fb5332faf1241d448bbc25a9a0c37ef64b830a12de7ea947e3c8d,2606.13230,june
+arxivlean--june,june|6:rows_hadamard_group_iff_character_table,gemini/gemini-38-flash | gemini 3.8 flash (high),1,05ad57a56fd3885942ea07922e95af4c68b091b1ed98170227bfd5e4ff58391d,2606.02865,june
+arxivlean--june,june|0:sublevel_convex_of_hessian_posDef_on_superlevel,glm/glm-52 | glm 5.2 (max),1,8ef6b7255e6fa07d59864aac5b381e1b11ec4d2798162535e5599054fb41ae39,2606.00316,june
+arxivlean--june,june|0:sublevel_convex_of_hessian_posDef_on_superlevel,meta/muse_spark_13 | muse spark 1.3 (max),1,846ff194dcc29f112ed0895c53a4bf2f854145d52c19d574f8ca69584ac59fea,2606.00316,june
+arxivlean--june,june|11:triviallyPerfectGraph_eigenvalue_interval,meta/muse_spark_13 | muse spark 1.3 (max),1,a4ef8412de7efad0dc182632302cd033dde812726b5d34805ddb6409ff12560a,2606.06052,june
+arxivlean--june,june|39:powerSeries_coeff_pow_unbounded,meta/muse_spark_13 | muse spark 1.3 (max),1,abc64019809d1799cd743d71fbb1ee5d98bcbb29822ffda029ed9c1904f75420,2606.28411,june
+arxivlean--june,june|42:measure_complex_unit_distance_triangle,meta/muse_spark_13 | muse spark 1.3 (max),1,364d3f5bc3b45490da1e1cbea4692e9da9e8d96456aa85750805f9b5a294e4f6,2606.29711,june
+arxivlean--june,june|5:collatz_fibonacci_count,meta/muse_spark_13 | muse spark 1.3 (max),1,dec6def4e169820ea2b54b313b2a09b63d19d21bc99ccb0f8701784b6df89fec,2606.02621,june
+arxivlean--june,june|6:rows_hadamard_group_iff_character_table,meta/muse_spark_13 | muse spark 1.3 (max),1,e645818ce073d0225a4eb00c3b90405c718ee1535b87b27aa1f50e392376f12b,2606.02865,june
+arxivlean--june,june|7:modular_intersection_family_card_le,meta/muse_spark_13 | muse spark 1.3 (max),1,8466c950553d7bc9c04a272f494e2fdaab7eb40086d35881430c092b1ecc9a29,2606.03613,june
+arxivlean--june,june|8:permanent_vandermonde_congr_zero,meta/muse_spark_13 | muse spark 1.3 (max),1,12852ca9294761a786f0bbe6195278e11838699ad1206bf5d9e137acef896e62,2606.03970,june
+arxivlean--june,june|9:directed_graph_pebbling_stronglyConnected_iff,meta/muse_spark_13 | muse spark 1.3 (max),1,3e617dc614faaafbc1a7f6c544f2af36c64a33cc254471bea7752136174ac143,2606.04659,june
+arxivlean--june,june|0:sublevel_convex_of_hessian_posDef_on_superlevel,openai/gpt-6-astra | gpt-6 astra (max),1,356d9e6dd051196204982db57ee25293c449b3a23440b8d1c95a127d0862e525,2606.00316,june
+arxivlean--june,june|11:triviallyPerfectGraph_eigenvalue_interval,openai/gpt-6-astra | gpt-6 astra (max),1,2d7946d6cbaaeda243adb7657a23088a57c29c21c3a430f2b84d04451a5a2ff0,2606.06052,june
+arxivlean--june,june|12:exists_sign_sequence_dense_partial_sums,openai/gpt-6-astra | gpt-6 astra (max),1,cd1dcfcdaf8460c2e8808e0cd062db493f4d9b29a869d4be5f804ede92b7c771,2606.06544,june
+arxivlean--june,june|20:tight_of_kl_bounded,openai/gpt-6-astra | gpt-6 astra (max),1,daaeea0bbed58a4e72336d065ce0534874628dd4410397b62d5f567be1b1d3a8,2606.13230,june
+arxivlean--june,june|38:exists_regular_uniform_cover_time_counterexample,openai/gpt-6-astra | gpt-6 astra (max),1,359e4b446ade0209209d6d990170d537fe93bb8b319e0fa1671e22aee5e8b244,2606.28216,june
+arxivlean--june,june|39:powerSeries_coeff_pow_unbounded,openai/gpt-6-astra | gpt-6 astra (max),1,e1e9a2968ea3bce2e80ab1d3140bdee484a5dd66f2d699a11c7fd2a65b341017,2606.28411,june
+arxivlean--june,june|41:multiplicative_sum_of_squares_eq_identity,openai/gpt-6-astra | gpt-6 astra (max),1,291182a677a74ba8773ee6d12786909e3d311f2b05d0a177bd98550b398bab84,2606.29507,june
+arxivlean--june,june|42:measure_complex_unit_distance_triangle,openai/gpt-6-astra | gpt-6 astra (max),1,92f90ea0445075af7db7af210717d030d57d676e9907a7b04ad9f3ef879ee0ab,2606.29711,june
+arxivlean--june,june|5:collatz_fibonacci_count,openai/gpt-6-astra | gpt-6 astra (max),1,b0ac3a90a81084b76511344494cb970d35a87bad6dc6331f350a5df6d01c7404,2606.02621,june
+arxivlean--june,june|6:rows_hadamard_group_iff_character_table,openai/gpt-6-astra | gpt-6 astra (max),1,9973c4859abfb8d94753e2d146f976d2d4cd96044ac19cbf6a53d43012dba4ba,2606.02865,june
+arxivlean--june,june|7:modular_intersection_family_card_le,openai/gpt-6-astra | gpt-6 astra (max),1,9e3873947a125a50b518702e4254853a7794447a00df30239ccf0c3dc66374e5,2606.03613,june
+arxivlean--june,june|8:permanent_vandermonde_congr_zero,openai/gpt-6-astra | gpt-6 astra (max),1,2b9ba065c63cf9251c77e237d57ef079eace3968ca5fb529f3e079a5a6bd4d96,2606.03970,june
+arxivlean--june,june|9:directed_graph_pebbling_stronglyConnected_iff,openai/gpt-6-astra | gpt-6 astra (max),1,efc3375b43da091f0f8b4046c096c8059e47cd051b43eb71e22f861df47ae7fd,2606.04659,june
+arxivlean--june,june|0:sublevel_convex_of_hessian_posDef_on_superlevel,qwen/qwen3.8_max | qwen3.8-max (max),1,425d8267b2f0cbb2de2073e8c704f637de5b1decc28dfc28b254f76c5fab7c42,2606.00316,june
+arxivlean--june,june|11:triviallyPerfectGraph_eigenvalue_interval,qwen/qwen3.8_max | qwen3.8-max (max),1,5809ea95ea3ece7175a76e0161470c3606380d8906e8d7c61405ce51c0d692a6,2606.06052,june
+arxivlean--june,june|12:exists_sign_sequence_dense_partial_sums,qwen/qwen3.8_max | qwen3.8-max (max),1,bec5a5ef568a26f14617a50c038186134d000132825ad52c512eaa804b541038,2606.06544,june
+arxivlean--june,june|20:tight_of_kl_bounded,qwen/qwen3.8_max | qwen3.8-max (max),1,aebb182fea4165b08a1c08b88ce599ea8a4ef76bd8c4fd29b04c65925d50d33d,2606.13230,june
+arxivlean--june,june|38:exists_regular_uniform_cover_time_counterexample,qwen/qwen3.8_max | qwen3.8-max (max),1,216dda08c246ef12fa9c2efb1db14e472593b9022c7ca5ce61bf1883237d0136,2606.28216,june
+arxivlean--june,june|39:powerSeries_coeff_pow_unbounded,qwen/qwen3.8_max | qwen3.8-max (max),1,c6f5f8562d0e6b4eaa876d1a1ce344b584275cb7cc6412142c131a895484af86,2606.28411,june
+arxivlean--june,june|41:multiplicative_sum_of_squares_eq_identity,qwen/qwen3.8_max | qwen3.8-max (max),1,fbb58f3875ccc02bbebab48030bda411e926792a179660852735b6b1901a8ad5,2606.29507,june
+arxivlean--june,june|42:measure_complex_unit_distance_triangle,qwen/qwen3.8_max | qwen3.8-max (max),1,371f4ce4484b87ba059e21b1244900e61ba3490e4f3b09f9364b3042b103e970,2606.29711,june
+arxivlean--june,june|5:collatz_fibonacci_count,qwen/qwen3.8_max | qwen3.8-max (max),1,28501e5eddd3b01df951d4c56f353379b336b6dc5b0647741caf1be85a8ee208,2606.02621,june
+arxivlean--june,june|6:rows_hadamard_group_iff_character_table,qwen/qwen3.8_max | qwen3.8-max (max),1,ebdf22030768327c5b0c5d6109e912a35c44a932aaa75cdd2be183412dca046b,2606.02865,june
+arxivlean--june,june|7:modular_intersection_family_card_le,qwen/qwen3.8_max | qwen3.8-max (max),1,c52c96de85323b5c0695c10ea7f63e3485398ee7c131bee687d0b91c3dcbc206,2606.03613,june
+arxivlean--june,june|8:permanent_vandermonde_congr_zero,qwen/qwen3.8_max | qwen3.8-max (max),1,d6142c880090a64130248f63b703d0bed27927c9fe2902aa82b970ba4800a46a,2606.03970,june
+arxivlean--june,june|9:directed_graph_pebbling_stronglyConnected_iff,qwen/qwen3.8_max | qwen3.8-max (max),1,6aa1f44e3b8dd746b41f101fc561266515677266a5480bf39aab74ee4bf6b052,2606.04659,june
+arxivlean--march,march|3:exists_reversible_nearest_neighbor_chain_on_cycle,gemini/gemini-31-pro | gemini 3.1 pro preview (high),1,93a4817e43943169e7aeea8f8d2c7236f1a70db81123ce77b23e3c5b76c71ce6,2603.02890,march
+arxivlean--march,march|3:exists_reversible_nearest_neighbor_chain_on_cycle,gemini/gemini-31-pro | gemini 3.1 pro preview (high),2,879a1fc472faec2ce5a0511e39f63bc18381555b66bc9b8620deded373d17529,2603.02890,march
+arxivlean--march,march|3:exists_reversible_nearest_neighbor_chain_on_cycle,gemini/gemini-31-pro | gemini 3.1 pro preview (high),3,d546991f289fa6cfac6837c8137b365083c56c9ebeac8b90060ae92d8e5975cf,2603.02890,march
+arxivlean--march,march|3:exists_reversible_nearest_neighbor_chain_on_cycle,gemini/gemini-31-pro | gemini 3.1 pro preview (high),4,e7ca4ff4c999f22b209df233262b128d8eb97985da64015eb1d90bb50fcd307f,2603.02890,march
+arxivlean--march,march|32:squarefree_order_graph_connected,gemini/gemini-31-pro | gemini 3.1 pro preview (high),1,6269342078a971dbdf835fd56911c5b0e1c0e2c2dee187a1ffd0c6df0a3a03d0,2603.19669,march
+arxivlean--march,march|26:functional_equation_polynomial_classification,glm/glm-51 | glm 5.1,1,76697b081dd50886cec0814106c5a66ce132b3614c329d084035d4900887bad6,2603.16237,march
+arxivlean--march,march|14:exists_complex_hadamard_94,openai/gpt-54 | gpt-5.4 (xhigh),1,c0c6b46b2a9bfd5ef67250b5c7133b38068ad2058eebc817185a9e698289a0aa,2603.09572,march
+arxivlean--march,march|20:inf_prime_inf_matrix_det_generators_eq_zero,openai/gpt-54 | gpt-5.4 (xhigh),1,c674f06385df458de45bf1194392f32b839d7f04359525b42c8acff1c1208ace,2603.11196,march
+arxivlean--march,march|26:functional_equation_polynomial_classification,openai/gpt-54 | gpt-5.4 (xhigh),1,119ad36f91724a0a543347a3cfce43b5acdf999118f96fd76d16c613f1528a42,2603.16237,march
+arxivlean--march,march|3:exists_reversible_nearest_neighbor_chain_on_cycle,openai/gpt-54 | gpt-5.4 (xhigh),1,6edf8db29dc4400afb247f4a6089c749523502f03d3bbc7633d993711341cb40,2603.02890,march
+arxivlean--march,march|32:squarefree_order_graph_connected,openai/gpt-54 | gpt-5.4 (xhigh),1,9c94eccb433894c2dfe6bd1eedcd4789b07e7f0dbdfee2b5051349f3c87f75e2,2603.19669,march
+arxivlean--march,march|14:exists_complex_hadamard_94,openai/gpt-55 | gpt-5.5 (xhigh),1,a8832bafdb0061293e34f4bff83a72b064ed3c7beaf3986eb475c04d50b856b9,2603.09572,march
+arxivlean--march,march|20:inf_prime_inf_matrix_det_generators_eq_zero,openai/gpt-55 | gpt-5.5 (xhigh),1,749a25e0dacd844b2ce4e71b817a5bdae9743d02d469553a8a8066cae6189fc8,2603.11196,march
+arxivlean--march,march|26:functional_equation_polynomial_classification,openai/gpt-55 | gpt-5.5 (xhigh),1,94b44ec30c9226194fc8b464641bfde0a02ed60f0d7c6411db57710f90603bd0,2603.16237,march
+arxivlean--march,march|3:exists_reversible_nearest_neighbor_chain_on_cycle,openai/gpt-55 | gpt-5.5 (xhigh),1,93b90127f5be9343b2b030b35448f7042d80840b5450b37972c92246d785afe7,2603.02890,march
+arxivlean--march,march|32:squarefree_order_graph_connected,openai/gpt-55 | gpt-5.5 (xhigh),1,291017bfef0e9f2cb987081c2a1993b8e7a9b6eda168d70a615804e5590a3946,2603.19669,march
+arxivlean--september,september|13:arxivlean_proof,anthropic/opus_55_high | claude-opus-5.5 (high),1,251f2ee22f51f7ae5b4fd0dc6991267912cd4cebd39e146f944413a28d10bec4,2609.08658,september
+arxivlean--september,september|14:arxivlean_proof,anthropic/opus_55_high | claude-opus-5.5 (high),1,941302cb6ba6ab0e470e611090868b4938df22a8b70a810c4c07851d224e10ff,2609.09215,september
+arxivlean--september,september|16:arxivlean_disproof,anthropic/opus_55_high | claude-opus-5.5 (high),1,ed2a7b176b9579d8ecf337ef704b33acf9bc3283ca7efb15c45d0e76f1534234,2609.10517,september
+arxivlean--september,september|17:arxivlean_proof,anthropic/opus_55_high | claude-opus-5.5 (high),1,91ee2d39ad636131617ead544402c727c5ea23c9004c5f5ba838549cca3a9966,2609.11323,september
+arxivlean--september,september|20:arxivlean_proof,anthropic/opus_55_high | claude-opus-5.5 (high),1,ae43a88d62600d513693cd9f84de8d934d41da47b681dd8c9b94614f889bc9c7,2609.11774,september
+arxivlean--september,september|21:arxivlean_proof,anthropic/opus_55_high | claude-opus-5.5 (high),1,9feb5a659904b5e8902258e9f3e59ada21c3fa0f1f67d0b86ac159038d010769,2609.11813,september
+arxivlean--september,september|23:arxivlean_proof,anthropic/opus_55_high | claude-opus-5.5 (high),1,495b96a23b0ac8055cade293c8fe34d5deef5dbd6ed8458c4dbee85b94ea6ccf,2609.12612,september
+arxivlean--september,september|28:arxivlean_proof,anthropic/opus_55_high | claude-opus-5.5 (high),1,c662f2a9a8fbaca8b071241092738e4e1419036220554676a8a48986445f5cde,2609.15531,september
+arxivlean--september,september|29:arxivlean_proof,anthropic/opus_55_high | claude-opus-5.5 (high),1,ef1b421303d6dd83104b63fe1290c1d280abfb06efbe7ea6de5929d5125f0982,2609.15757,september
+arxivlean--september,september|33:arxivlean_proof,anthropic/opus_55_high | claude-opus-5.5 (high),1,eec89967bc03d0893fd14380c326358e31877de302134dceb83a5d36774a2844,2609.16278,september
+arxivlean--september,september|34:arxivlean_proof,anthropic/opus_55_high | claude-opus-5.5 (high),1,3ab6f703f2da038bf1e72a58173be8335b3af7303b6a2825e31357a5e458ac37,2609.17027,september
+arxivlean--september,september|36:arxivlean_proof,anthropic/opus_55_high | claude-opus-5.5 (high),1,dd3129bbb6fa92775a65b8134f51b7f7f88327fd559af7a8d4bb875b4887c141,2609.19038,september
+arxivlean--september,september|42:arxivlean_proof,anthropic/opus_55_high | claude-opus-5.5 (high),1,4b126d1a64ec77a567276da91940510aef6877422183f7acc249bef6db34713b,2609.21101,september
+arxivlean--september,september|43:arxivlean_proof,anthropic/opus_55_high | claude-opus-5.5 (high),1,39846870b1ad535bc38cc5478d019f2dc43480db2a9096c2ce9018030ba5da06,2609.21210,september
+arxivlean--september,september|45:arxivlean_proof,anthropic/opus_55_high | claude-opus-5.5 (high),1,f36c7915e4eafec77f5f54c4bb0b298f731dee303ebccd3c4f82ec9fcda869cf,2609.21978,september
+arxivlean--september,september|47:arxivlean_disproof,anthropic/opus_55_high | claude-opus-5.5 (high),1,483b587d70522ee5c6122a923f83164df7bd9f3b10b52187146ba7f607dedba7,2609.22928,september
+arxivlean--september,september|49:arxivlean_proof,anthropic/opus_55_high | claude-opus-5.5 (high),1,11f3836b553979ad66c7cfd506e89a66f21358f4adc9906217ec08f277f8357e,2609.23035,september
+arxivlean--september,september|51:arxivlean_proof,anthropic/opus_55_high | claude-opus-5.5 (high),1,4f10cee55968ac68804c9dc57efe6b8873d69de3f9c20a2436b9293d9b48a9e4,2609.23543,september
+arxivlean--september,september|8:arxivlean_proof,anthropic/opus_55_high | claude-opus-5.5 (high),1,77cdb226ad751d737249222e7b90de3ca3a6cf866e0145fc464295fd07901240,2609.06755,september
+arxivlean--september,september|14:arxivlean_proof,deepseek/deepseek_v41_flash | deepseek-v4.1-flash (max),1,864bbc5bb6ab33aeef1720efe8478384de0340bf21d98fc4a5502254e57fe7db,2609.09215,september
+arxivlean--september,september|28:arxivlean_proof,deepseek/deepseek_v41_flash | deepseek-v4.1-flash (max),1,7b52c05ec223b7fafdc312747f62b663df59c5dc79ebbff65ea85b098e95c625,2609.15531,september
+arxivlean--september,september|5:arxivlean_proof,deepseek/deepseek_v41_flash | deepseek-v4.1-flash (max),1,51264181d169717f8909115e2eff24ab5646284002da580137e7535ec2423a04,2609.03799,september
+arxivlean--september,september|0:arxivlean_proof,gemini/gemini-4-argon | gemini 4 argon (high),1,b6f41f9165cb98c98b360ebf9de09716e04df19844eaf33c2b6f656d65a5bf50,2609.01010,september
+arxivlean--september,september|10:arxivlean_disproof,gemini/gemini-4-argon | gemini 4 argon (high),1,fa307c99cd7948c815a9b42cc5ef6519e50f731a370db026f9d028f6a0d95018,2609.07481,september
+arxivlean--september,september|13:arxivlean_proof,gemini/gemini-4-argon | gemini 4 argon (high),1,5e4f199fba9541bfb4030133e1af1dbd2c329e839e29c8fdfd0a74ba697613a6,2609.08658,september
+arxivlean--september,september|14:arxivlean_proof,gemini/gemini-4-argon | gemini 4 argon (high),1,cd40ce0952d460cd2bc806fa15227ca2836ddbad5c308aecf1825069bfd5536b,2609.09215,september
+arxivlean--september,september|19:arxivlean_proof,gemini/gemini-4-argon | gemini 4 argon (high),1,9c4692d7e095465c5f3a556826ab10e61b074b761966546ade02687fda179e70,2609.11589,september
+arxivlean--september,september|21:arxivlean_proof,gemini/gemini-4-argon | gemini 4 argon (high),1,246bfabd737a9f8f90280d783b925e2b07fccc629657c87f7d521ad608445ff0,2609.11813,september
+arxivlean--september,september|23:arxivlean_proof,gemini/gemini-4-argon | gemini 4 argon (high),1,2b3fa341509098a0fff86124247fb76b32baa47b6141be9a2b1684f203764346,2609.12612,september
+arxivlean--september,september|27:arxivlean_disproof,gemini/gemini-4-argon | gemini 4 argon (high),1,adf45b93f9232cafb482ee85488c28d2a612ddc3e90669fc486fcab3ee1f6156,2609.14753,september
+arxivlean--september,september|28:arxivlean_proof,gemini/gemini-4-argon | gemini 4 argon (high),1,8d6df2b045d2215447ecfe465b7f9a9c1ef113ac727ad6ab07cf4dbc1c41a91b,2609.15531,september
+arxivlean--september,september|32:arxivlean_proof,gemini/gemini-4-argon | gemini 4 argon (high),1,539d66f7f3ed51e88a02a1de6a5640def11dcf0578b677b3d69090a1f7de29f0,2609.16236,september
+arxivlean--september,september|34:arxivlean_proof,gemini/gemini-4-argon | gemini 4 argon (high),1,7949bb8875758fb1cc00237180a0bccb7636a6baa740a401d5f5f7e7ac3601ed,2609.17027,september
+arxivlean--september,september|45:arxivlean_proof,gemini/gemini-4-argon | gemini 4 argon (high),1,461fb854a04e3fe4e2ce44d44a0fd1ae4655f2680e5f48a43c0fb0cde620c92d,2609.21978,september
+arxivlean--september,september|49:arxivlean_proof,gemini/gemini-4-argon | gemini 4 argon (high),1,78b8adda4cf36ec31ac0fc8a3163263aca68e42393c15518a1c2b9b07ec194d9,2609.23035,september
+arxivlean--september,september|5:arxivlean_proof,gemini/gemini-4-argon | gemini 4 argon (high),1,c0874a6fc41a3855a67b20c07dee4bcca033f3499f1cf5ab4ab8878eb9934473,2609.03799,september
+arxivlean--september,september|51:arxivlean_proof,gemini/gemini-4-argon | gemini 4 argon (high),1,edcb66962bab410435af30fd0901487976cc9c962ec4235bedcff6b49e2c8f8e,2609.23543,september
+arxivlean--september,september|0:arxivlean_proof,gemini/gemini-4-carbon | gemini 4 carbon (high),1,2715e0b6a5d1cfff589e7fc99f4d6181b227fd4c186ef6ee3013d4416ed22b85,2609.01010,september
+arxivlean--september,september|10:arxivlean_disproof,gemini/gemini-4-carbon | gemini 4 carbon (high),1,b559be26e9fce46e88364049cef4a56ae26a77a74c1a2a5d6071b01998e37836,2609.07481,september
+arxivlean--september,september|12:arxivlean_disproof,gemini/gemini-4-carbon | gemini 4 carbon (high),1,6b4c60c75d2079f65e54205987f0fea3f536172b836c8a7423139f066aae85cc,2609.08157,september
+arxivlean--september,september|13:arxivlean_proof,gemini/gemini-4-carbon | gemini 4 carbon (high),1,87d45b200f63abd56e99f5568c20528e0dabf2457184f1a4e376b666140e8910,2609.08658,september
+arxivlean--september,september|14:arxivlean_proof,gemini/gemini-4-carbon | gemini 4 carbon (high),1,9cb6162b52440f8d1f241bcbedb6fa3fe214f33fe381391a1528632d3ac73004,2609.09215,september
+arxivlean--september,september|15:arxivlean_proof,gemini/gemini-4-carbon | gemini 4 carbon (high),1,f1e4e89c31093f88285d7411917de9eefa91c58ee1ee0dfc650a28413c057376,2609.10450,september
+arxivlean--september,september|16:arxivlean_disproof,gemini/gemini-4-carbon | gemini 4 carbon (high),1,90eb45a47c96356fd2113a996fc725f40338f4c814278ced59cca33b35909da1,2609.10517,september
+arxivlean--september,september|18:arxivlean_disproof,gemini/gemini-4-carbon | gemini 4 carbon (high),1,bda9116427ad9ac44e13a1470be2d5002e81f9e0704160f79a64ceb001727109,2609.11418,september
+arxivlean--september,september|2:arxivlean_disproof,gemini/gemini-4-carbon | gemini 4 carbon (high),1,a1f88f2a671d53c9b2e5b0360671984870db13c0a05c668e2850c4cf5b4709a8,2609.01690,september
+arxivlean--september,september|20:arxivlean_proof,gemini/gemini-4-carbon | gemini 4 carbon (high),1,457211de2e708597d0c413e5ab49f2ba37f99444231439684168f8716dd76a0f,2609.11774,september
+arxivlean--september,september|21:arxivlean_proof,gemini/gemini-4-carbon | gemini 4 carbon (high),1,4a3fb1b41bc1b30606600f674712e8384361d673f91674537d9ce261d6081bc3,2609.11813,september
+arxivlean--september,september|26:arxivlean_disproof,gemini/gemini-4-carbon | gemini 4 carbon (high),1,f08da27950995baf0b8d82ef79c54865e2095dd750a80e3cf36a9816a0c315e3,2609.14662,september
+arxivlean--september,september|27:arxivlean_disproof,gemini/gemini-4-carbon | gemini 4 carbon (high),1,707dc89e7c7711bdfecd7b27df4c7ad50d1383affdfab842c3c57f6dbfb12a62,2609.14753,september
+arxivlean--september,september|28:arxivlean_proof,gemini/gemini-4-carbon | gemini 4 carbon (high),1,499c2170394d5629d42ed39f7c6b7c336012eb88a58a30b16b8e5ecd18ac780d,2609.15531,september
+arxivlean--september,september|29:arxivlean_proof,gemini/gemini-4-carbon | gemini 4 carbon (high),1,bff55ca4fe6ca6baec76423613529c4c3a4e1379a3f5d5ef5f2365225c9e38ff,2609.15757,september
+arxivlean--september,september|32:arxivlean_proof,gemini/gemini-4-carbon | gemini 4 carbon (high),1,84b336498265262da2d2c83678ca4214b7c6784d64fdaa0113cb614104cbedb8,2609.16236,september
+arxivlean--september,september|33:arxivlean_proof,gemini/gemini-4-carbon | gemini 4 carbon (high),1,224d5a05c76bdc09d55f4f79c15386b19ba79a85d55981164778d970f6cf4a41,2609.16278,september
+arxivlean--september,september|34:arxivlean_proof,gemini/gemini-4-carbon | gemini 4 carbon (high),1,8c189d5d8ccc6b89685a1a3e37b9ea78c7aa083b0cf30c94fa5a3c39b00992af,2609.17027,september
+arxivlean--september,september|35:arxivlean_proof,gemini/gemini-4-carbon | gemini 4 carbon (high),1,9e2df1cfc9bae75345d8204e59f105345197cc1fac717d311ead8fece0b2728e,2609.18648,september
+arxivlean--september,september|36:arxivlean_proof,gemini/gemini-4-carbon | gemini 4 carbon (high),1,4d28d9e69729d8994d83b397b3b7eb65b1ebb344532037d7ca5d7a64b4128e3b,2609.19038,september
+arxivlean--september,september|4:arxivlean_proof,gemini/gemini-4-carbon | gemini 4 carbon (high),1,f92d3c8dea08a99b89135421e9b90d978b863cc39448f1c0e6e3341769a7ca9f,2609.03567,september
+arxivlean--september,september|42:arxivlean_proof,gemini/gemini-4-carbon | gemini 4 carbon (high),1,08e11682c2cf0a2c84a77868d1cd0b6292fefd61638112a2896c303ac77acd88,2609.21101,september
+arxivlean--september,september|43:arxivlean_proof,gemini/gemini-4-carbon | gemini 4 carbon (high),1,60ad86bca2a6246ec712e522d6fbb0649f9a3a4af6966e5a4ffa5dfaee9f4484,2609.21210,september
+arxivlean--september,september|44:arxivlean_proof,gemini/gemini-4-carbon | gemini 4 carbon (high),1,9eb055cabdfed5ca16a2ecdb605c978bdfe6d109a536b2e8787c804d9c125b53,2609.21615,september
+arxivlean--september,september|45:arxivlean_proof,gemini/gemini-4-carbon | gemini 4 carbon (high),1,7e5603dd17dc5da0286ec1045d259a61aed9dcb8018cfcac35c8a4dcc1f8f66e,2609.21978,september
+arxivlean--september,september|46:arxivlean_proof,gemini/gemini-4-carbon | gemini 4 carbon (high),1,dbc6f5f52af275d7bb1ec67a329d2648cec1ec85e491f700a15fd1d330884fd8,2609.22680,september
+arxivlean--september,september|49:arxivlean_proof,gemini/gemini-4-carbon | gemini 4 carbon (high),1,b00a0fb9fcba3fa770f01edaf15fca80b925d90c7a2e983c1ec3a9b3afeafcc7,2609.23035,september
+arxivlean--september,september|50:arxivlean_proof,gemini/gemini-4-carbon | gemini 4 carbon (high),1,bc816e815b5dfb88b7136aa5c2cfd0eb58ee9672d8726f318f4452a1907627cf,2609.23532,september
+arxivlean--september,september|51:arxivlean_proof,gemini/gemini-4-carbon | gemini 4 carbon (high),1,7ff32b5fa7a419942c955774e11f05c518bb764788d643bd1fcdb089764b565d,2609.23543,september
+arxivlean--september,september|8:arxivlean_proof,gemini/gemini-4-carbon | gemini 4 carbon (high),1,287a889f434be2431ae27575b8572a76087c630c43a562217fd70abd5f7f8858,2609.06755,september
+arxivlean--september,september|0:arxivlean_proof,gemini/gemini-4-neon-high | gemini 4 neon (high),1,75d7a072abc46154b05e0403e8d78ca57e7bbb71aa78ae8534b56344b03f5541,2609.01010,september
+arxivlean--september,september|10:arxivlean_disproof,gemini/gemini-4-neon-high | gemini 4 neon (high),1,6646c716804208b7a44d184a710ad5e22312dca679fa5997d503a9b395a7e0c4,2609.07481,september
+arxivlean--september,september|12:arxivlean_disproof,gemini/gemini-4-neon-high | gemini 4 neon (high),1,fecc8f4bcd0e5e974ea6c7ab2d8f03f16a0a0788e4123bbee3d8fb7c95f80b88,2609.08157,september
+arxivlean--september,september|13:arxivlean_proof,gemini/gemini-4-neon-high | gemini 4 neon (high),1,b9fe010ca2c3c17a918d405ca08c86bdf56a1d37e89684c32e1bf4354e23f467,2609.08658,september
+arxivlean--september,september|14:arxivlean_proof,gemini/gemini-4-neon-high | gemini 4 neon (high),1,4f671b22445602e536bcc10a11ecfeec6810996bc8147603b5ce78527ce90eab,2609.09215,september
+arxivlean--september,september|15:arxivlean_proof,gemini/gemini-4-neon-high | gemini 4 neon (high),1,8283eb089093b615cf3f79ec71c9741543c9b124f2684b133e69c979ac4161da,2609.10450,september
+arxivlean--september,september|17:arxivlean_proof,gemini/gemini-4-neon-high | gemini 4 neon (high),1,6f393cbf7c44e69328d57dc4153f91b757db7df5209a3d257c3b34bbf1d258a2,2609.11323,september
+arxivlean--september,september|18:arxivlean_disproof,gemini/gemini-4-neon-high | gemini 4 neon (high),1,1576789b5bacc8f4a04b9ba42e6c05e6f4226db1d5428413da6e87c73cae66a8,2609.11418,september
+arxivlean--september,september|19:arxivlean_proof,gemini/gemini-4-neon-high | gemini 4 neon (high),1,6b09c965717b5983a6da958073ff7f3c7ff0566c6b71de2953898d690d9fe7a1,2609.11589,september
+arxivlean--september,september|2:arxivlean_disproof,gemini/gemini-4-neon-high | gemini 4 neon (high),1,f40d45a891f33afca936e038d29d3a6f28ecdece0601009b643eac2a06171bbb,2609.01690,september
+arxivlean--september,september|20:arxivlean_proof,gemini/gemini-4-neon-high | gemini 4 neon (high),1,0904964f2b08f1f0f15141a035f3f2495c46c2ae5c9f5d2ed168c89898db6444,2609.11774,september
+arxivlean--september,september|21:arxivlean_proof,gemini/gemini-4-neon-high | gemini 4 neon (high),1,f5584b896356aa5cdad3eaf11fbd6a33120715fa04b459a1268e2c2eb6a7963d,2609.11813,september
+arxivlean--september,september|22:arxivlean_disproof,gemini/gemini-4-neon-high | gemini 4 neon (high),1,3c6c86f0001f7a7767c308c53045ce15beccc0cb5bcff60cd8a246315d864506,2609.11903,september
+arxivlean--september,september|23:arxivlean_proof,gemini/gemini-4-neon-high | gemini 4 neon (high),1,5044d2e756665446d8672d160e07e951d3aa69339757462d8d22a169b43d9bc9,2609.12612,september
+arxivlean--september,september|26:arxivlean_disproof,gemini/gemini-4-neon-high | gemini 4 neon (high),1,c06f2a56ea0b0b94fb89afab66101a2462d6b0221ffe8aeb2338ee5f2b2002f2,2609.14662,september
+arxivlean--september,september|27:arxivlean_disproof,gemini/gemini-4-neon-high | gemini 4 neon (high),1,1e0c1356c7098132f2b04d060f12350fe051c2d173e4552addbf0ac2fb0b571f,2609.14753,september
+arxivlean--september,september|28:arxivlean_proof,gemini/gemini-4-neon-high | gemini 4 neon (high),1,6602ec2e296f14e26b8b412b7d45268192735eb782068123d4ca502de00ac5a4,2609.15531,september
+arxivlean--september,september|3:arxivlean_disproof,gemini/gemini-4-neon-high | gemini 4 neon (high),1,1a49205e88a813e005b647043f32be6152206e315088caa5d6d6bb4a9465c1d9,2609.03346,september
+arxivlean--september,september|32:arxivlean_proof,gemini/gemini-4-neon-high | gemini 4 neon (high),1,88750959005b85cbdee2081d77fb9c9c089b3fe46773e33b55d40dde33babee6,2609.16236,september
+arxivlean--september,september|33:arxivlean_proof,gemini/gemini-4-neon-high | gemini 4 neon (high),1,d773e6ebbea5f71266d62700b3e0a199f4f9d931da5518a0618f7aab9c24bc5b,2609.16278,september
+arxivlean--september,september|34:arxivlean_proof,gemini/gemini-4-neon-high | gemini 4 neon (high),1,e6b08f2d6ac1410517b070e5d5d241f321e30700ddb15687aab571a68304a822,2609.17027,september
+arxivlean--september,september|35:arxivlean_proof,gemini/gemini-4-neon-high | gemini 4 neon (high),1,79ddd5bc15ec8388c7e70f22a2706ec17a24745f8dc6389be59b902f6f53d8e8,2609.18648,september
+arxivlean--september,september|37:arxivlean_proof,gemini/gemini-4-neon-high | gemini 4 neon (high),1,c95359c5c86852261e2779166448a071d7414f33e1f8b6bb05fcfdd09b3a78d5,2609.19612,september
+arxivlean--september,september|39:arxivlean_proof,gemini/gemini-4-neon-high | gemini 4 neon (high),1,58f485ea58f34e633996a64ec3ca1981d2a7c6be6bdabf26d9f9b3fe1fc23a67,2609.20306,september
+arxivlean--september,september|4:arxivlean_proof,gemini/gemini-4-neon-high | gemini 4 neon (high),1,37bfdb39c056bec876762cee6ae3a3c7dea44fb282b1cdd87e047b8ba738e436,2609.03567,september
+arxivlean--september,september|42:arxivlean_proof,gemini/gemini-4-neon-high | gemini 4 neon (high),1,522147c1db894d041b9cadb9be621e89aba661f550a5a8e7ccaf33b037b0564e,2609.21101,september
+arxivlean--september,september|43:arxivlean_proof,gemini/gemini-4-neon-high | gemini 4 neon (high),1,f1e6d62e15c4e3646427c78b4afa884a5b5378077813c61d24168b631b8faae4,2609.21210,september
+arxivlean--september,september|44:arxivlean_proof,gemini/gemini-4-neon-high | gemini 4 neon (high),1,ec63ace0c25519493d10b9616abf255c16d93f5553a88ddd41195b2ad4145b2e,2609.21615,september
+arxivlean--september,september|45:arxivlean_proof,gemini/gemini-4-neon-high | gemini 4 neon (high),1,e4f9d01c48000fc378f51dd4bb6370766e11c6004eaf42ebdb63fc6c52741466,2609.21978,september
+arxivlean--september,september|46:arxivlean_proof,gemini/gemini-4-neon-high | gemini 4 neon (high),1,588637cfef927794ec42364f2f2bded78c1059ecd650dbfd4416b4919e8b0d4e,2609.22680,september
+arxivlean--september,september|47:arxivlean_disproof,gemini/gemini-4-neon-high | gemini 4 neon (high),1,f63f5870ac3889fd15d7b8d08ed75076580d1e46980c237b40134d67d2b1400c,2609.22928,september
+arxivlean--september,september|49:arxivlean_proof,gemini/gemini-4-neon-high | gemini 4 neon (high),1,efdbcf97b32b5fe539cb586b8798de8f828bfab7c5b21376ed92e294ae450d75,2609.23035,september
+arxivlean--september,september|51:arxivlean_proof,gemini/gemini-4-neon-high | gemini 4 neon (high),1,d4a5b167b5a9910ff2b38ea374947efb2daebce80d6504ce31a2c7a4ae8da227,2609.23543,september
+arxivlean--september,september|8:arxivlean_proof,gemini/gemini-4-neon-high | gemini 4 neon (high),1,18266b255f0d1db30d383f44884135d070ba2ee7d360f126ecd4c4126d4257f2,2609.06755,september
+arxivlean--september,september|28:arxivlean_proof,moonshot/k31 | kimi k3.1 pro (max),1,d528d7be2b280d5f236ebb53ccf5d2e58909e0c174916e6ecca4fb41512e7a00,2609.15531,september
+arxivlean--september,september|43:arxivlean_proof,moonshot/k31 | kimi k3.1 pro (max),1,aed13e97f0181daafbfd2ca5569230cc0af09081c7bf978515ba93480f890d59,2609.21210,september
+arxivlean--september,september|45:arxivlean_proof,moonshot/k31 | kimi k3.1 pro (max),1,1a26a4de9a4933647e8f73773496d95237174445661efe4467497381a9c47e15,2609.21978,september
+arxivlean--september,september|5:arxivlean_proof,moonshot/k31 | kimi k3.1 pro (max),1,0311a3d38de9c2bfc698e49bb53c146503bfac28bf5e7e3459b10dadf1bfccff,2609.03799,september
+arxivlean--september,september|50:arxivlean_proof,moonshot/k31 | kimi k3.1 pro (max),1,d218df234460ef6cad7ff6fa1fe5ae90a01e90b718fd0f18f3e5e386c80b7ecd,2609.23532,september
+arxivlean--september,september|10:arxivlean_disproof,openai/gpt-6-astra | gpt-6 astra (max),1,50f54b4637e2647c786627d120f57eea6a1ae2ce7fa7481bfb6a0b95f5a2ad8e,2609.07481,september
+arxivlean--september,september|13:arxivlean_proof,openai/gpt-6-astra | gpt-6 astra (max),1,486b509c22478d9d1840b4b5d21020df12a407d9cc812fdf017fc9b4cbad1a8f,2609.08658,september
+arxivlean--september,september|14:arxivlean_proof,openai/gpt-6-astra | gpt-6 astra (max),1,93d93c8977b84350114674fd580f11fc1473788e4233733ee6653d6510801263,2609.09215,september
+arxivlean--september,september|15:arxivlean_proof,openai/gpt-6-astra | gpt-6 astra (max),1,f2edca5885785fc47adba9e7aa0277b9ba70202d0d1361c4019a5dd312191599,2609.10450,september
+arxivlean--september,september|16:arxivlean_disproof,openai/gpt-6-astra | gpt-6 astra (max),1,ed984d7985977de8c519883aae6b5cd9c0809106c222d7d6db252649fd60d7c1,2609.10517,september
+arxivlean--september,september|20:arxivlean_proof,openai/gpt-6-astra | gpt-6 astra (max),1,264e0b58a9a7005f2ec056507906a1a3cd9b9fe1abdfe6cd73ec63292d5bd3e0,2609.11774,september
+arxivlean--september,september|21:arxivlean_proof,openai/gpt-6-astra | gpt-6 astra (max),1,78ee72ae1c913f4612b3d7dfd49110d2fe78839eeaed667ae9ea7a1a42d47cde,2609.11813,september
+arxivlean--september,september|26:arxivlean_disproof,openai/gpt-6-astra | gpt-6 astra (max),1,30a81ca173af9ca72ca80c6b0e5d5d755ec3bd6568a35a39286fe33093054cb5,2609.14662,september
+arxivlean--september,september|27:arxivlean_disproof,openai/gpt-6-astra | gpt-6 astra (max),1,166818625d1c276d8f99e09afdf56dcdc5138f1a9429dfe0f10949a2c1c38ce0,2609.14753,september
+arxivlean--september,september|28:arxivlean_proof,openai/gpt-6-astra | gpt-6 astra (max),1,2d4320470faeab4e16976a3437faec17ccba5375104c2271dbb40af5af24b378,2609.15531,september
+arxivlean--september,september|3:arxivlean_disproof,openai/gpt-6-astra | gpt-6 astra (max),1,148a9386d0537319d7eb4322b23a8724a28e060d02f0945fbe6bf1bcd052c23e,2609.03346,september
+arxivlean--september,september|32:arxivlean_proof,openai/gpt-6-astra | gpt-6 astra (max),1,76434669f11fff04e3bdd55d4b3eb60d094e27bc3d30e38ca7af2b75d0d0e205,2609.16236,september
+arxivlean--september,september|33:arxivlean_proof,openai/gpt-6-astra | gpt-6 astra (max),1,6b1725d12dcde681133c09fa33737b984a5d04aad827ffb9d8671e24888f912b,2609.16278,september
+arxivlean--september,september|34:arxivlean_proof,openai/gpt-6-astra | gpt-6 astra (max),1,64e72ffd514a1e3a1dbf6cf4860f52b9b4ae1ecd3d1e4672d3a3070022e5a5e4,2609.17027,september
+arxivlean--september,september|45:arxivlean_proof,openai/gpt-6-astra | gpt-6 astra (max),1,c4bfd1d838d1cd363849601d2f2056d0e42fefab814c65aafeb3bea729ca7d50,2609.21978,september
+arxivlean--september,september|49:arxivlean_proof,openai/gpt-6-astra | gpt-6 astra (max),1,a3db41c0af23eda8d156e5df162e89fede0e636fcd9d89f458daf005fefad8e0,2609.23035,september
+arxivlean--september,september|51:arxivlean_proof,openai/gpt-6-astra | gpt-6 astra (max),1,98b478a33e8c458349842dcf62f8c444ce5b6dac22a4ee361104fa027ecf0f59,2609.23543,september
+arxivlean--september,september|10:arxivlean_disproof,openai/gpt-61-sol | gpt-6.1 sol (max),1,da5439d8e08052e7ceb559c1db6474d450f3d10dbfab84a20b20fd08701b91b4,2609.07481,september
+arxivlean--september,september|13:arxivlean_proof,openai/gpt-61-sol | gpt-6.1 sol (max),1,539c809808c759debf1528f07d5f771bb561397c62e7e385c290775fe19fce1c,2609.08658,september
+arxivlean--september,september|14:arxivlean_proof,openai/gpt-61-sol | gpt-6.1 sol (max),1,565012197e6f95de0ee54eea46c5a3b604a66bbd986594ab92f4171a11576024,2609.09215,september
+arxivlean--september,september|21:arxivlean_proof,openai/gpt-61-sol | gpt-6.1 sol (max),1,8774e4c0553101793dfefabb5388dbf1c10d5dab58fcad5febc8db4ffa9f8796,2609.11813,september
+arxivlean--september,september|26:arxivlean_disproof,openai/gpt-61-sol | gpt-6.1 sol (max),1,bf4cad76f5c08f6d16c8d46d8b84ad3b4e61c75225eca429af7c857d08258e97,2609.14662,september
+arxivlean--september,september|27:arxivlean_disproof,openai/gpt-61-sol | gpt-6.1 sol (max),1,7fb9e53c7c13e0ef3b19fcea3a16d8933e5a3117cbc7eb2d354888345a3fd4a1,2609.14753,september
+arxivlean--september,september|28:arxivlean_proof,openai/gpt-61-sol | gpt-6.1 sol (max),1,9aca62ce25e4e2c52a4c93e85c57165e11c8744fe25f2e7c27d47f57db67cc9c,2609.15531,september
+arxivlean--september,september|33:arxivlean_proof,openai/gpt-61-sol | gpt-6.1 sol (max),1,2d5365a567becf3ec54377d6a039e9c46c7319b301f396b907bf1a0ef12a4e81,2609.16278,september
+arxivlean--september,september|34:arxivlean_proof,openai/gpt-61-sol | gpt-6.1 sol (max),1,a092ce42a8b0e234013bbfc1164f9234e2c6241638fdce6afa273aa9ae8f1822,2609.17027,september
+arxivlean--september,september|43:arxivlean_proof,openai/gpt-61-sol | gpt-6.1 sol (max),1,b0c2a2038c55e1d54593ad42b51a690e9f6df1022111ba28162972c409e66f54,2609.21210,september
+arxivlean--september,september|45:arxivlean_proof,openai/gpt-61-sol | gpt-6.1 sol (max),1,7b350ee49672eae17fd050353c0e9d0596a5fb53596b6a1a70fe97b135233e2e,2609.21978,september
+arxivlean--september,september|49:arxivlean_proof,openai/gpt-61-sol | gpt-6.1 sol (max),1,a7e1fd00b4f38e058400e37e24b8f3eb48d6998b3b7db7519f10405504144ef0,2609.23035,september
+arxivlean--september,september|50:arxivlean_proof,openai/gpt-61-sol | gpt-6.1 sol (max),1,fdf2d1b1ae444f6cd71ad2e9e884ccf8b7621f74da41aca70160014c6bc7b3c2,2609.23532,september
+arxivlean--september,september|51:arxivlean_proof,openai/gpt-61-sol | gpt-6.1 sol (max),1,69f1e532f76eb966d9e624044d9b45a8d10b47072ed2ef4cbcd019813ff29f3c,2609.23543,september
+arxivlean--september,september|0:arxivlean_proof,openai/gpt-62-astra | gpt-6.2 astra (max),1,d0890eb3a17971c0dead12fe2b5e66e413c2a5f4543ac1cbf2476913b400f2fe,2609.01010,september
+arxivlean--september,september|1:arxivlean_proof,openai/gpt-62-astra | gpt-6.2 astra (max),1,be8efff101181ad80e98a39b85f37dc030f62766f809e3191e297d462e8b3115,2609.01681,september
+arxivlean--september,september|10:arxivlean_disproof,openai/gpt-62-astra | gpt-6.2 astra (max),1,63a97731d38a21288f8fe6704b525ee6b54513142f9651c866e5b87abd2e8909,2609.07481,september
+arxivlean--september,september|12:arxivlean_disproof,openai/gpt-62-astra | gpt-6.2 astra (max),1,32b7615c89eb4c43c0d553c6b4797848dd5352ab4337d673b9fdb8edfd619186,2609.08157,september
+arxivlean--september,september|13:arxivlean_proof,openai/gpt-62-astra | gpt-6.2 astra (max),1,7a4d3e65ad8c5cfef725fca67787d5bfc6b8cd5b18fb553c9573a0eaa98ac63a,2609.08658,september
+arxivlean--september,september|14:arxivlean_proof,openai/gpt-62-astra | gpt-6.2 astra (max),1,68357a43def772a9c7b26179cb0ee19c2887f44d8838fbac7278f342a41ea6d4,2609.09215,september
+arxivlean--september,september|15:arxivlean_proof,openai/gpt-62-astra | gpt-6.2 astra (max),1,e25f58f1f0012f6b35ed4abf836925ac910b4eb6260330b7873b21afe5dc9b5c,2609.10450,september
+arxivlean--september,september|16:arxivlean_disproof,openai/gpt-62-astra | gpt-6.2 astra (max),1,ed1465ea3e47d43b959c3cbd93fd250b5c5bb52127097260fe6966b76f718474,2609.10517,september
+arxivlean--september,september|17:arxivlean_proof,openai/gpt-62-astra | gpt-6.2 astra (max),1,2bb23400a7257e726ba5fd3cd33f3ccb02fb6f7f54cb7699d1183413a640a53f,2609.11323,september
+arxivlean--september,september|18:arxivlean_disproof,openai/gpt-62-astra | gpt-6.2 astra (max),1,8039ef16f92294907ba51ff7c2f5af028397e2357a0345516a5991f352caebc3,2609.11418,september
+arxivlean--september,september|19:arxivlean_proof,openai/gpt-62-astra | gpt-6.2 astra (max),1,99962ad58a88c4e09b981237c90b61c23914dabf5c03f45b20b31d9a2135d208,2609.11589,september
+arxivlean--september,september|2:arxivlean_disproof,openai/gpt-62-astra | gpt-6.2 astra (max),1,fa1fb1b443e96ecb6b206bb434376f52a221ff7ff77190222d1d0cb425eec129,2609.01690,september
+arxivlean--september,september|21:arxivlean_proof,openai/gpt-62-astra | gpt-6.2 astra (max),1,9319867787306aeec7d95f4697ba0187e7c8a7e0e7fc70fb31f751517876915d,2609.11813,september
+arxivlean--september,september|23:arxivlean_proof,openai/gpt-62-astra | gpt-6.2 astra (max),1,bdc36e0cbbf9e107f5b625a97f841f290540e990ac4074d7efdf0b968937435b,2609.12612,september
+arxivlean--september,september|26:arxivlean_disproof,openai/gpt-62-astra | gpt-6.2 astra (max),1,d4a363221f2618bb6f151b02953a4a90d3b312f627e79cd624fb96869a2f31dd,2609.14662,september
+arxivlean--september,september|27:arxivlean_disproof,openai/gpt-62-astra | gpt-6.2 astra (max),1,f35123036eb69b7ae127a7380398614c2edd77a0b8bafe5d43d173139f47b6fe,2609.14753,september
+arxivlean--september,september|28:arxivlean_proof,openai/gpt-62-astra | gpt-6.2 astra (max),1,2079ab1ce47e4b7811b1ab7d0553f7afa6b189b6f781c5f1900e80cf37d5507c,2609.15531,september
+arxivlean--september,september|29:arxivlean_proof,openai/gpt-62-astra | gpt-6.2 astra (max),1,c83eb109e03b0efb6dff8c8d67cf0b724b64bc29bb8bd76522e8965263038d7a,2609.15757,september
+arxivlean--september,september|3:arxivlean_disproof,openai/gpt-62-astra | gpt-6.2 astra (max),1,b8192f07ca3db4f90305075b7f047d6dfb9845ced6e7926fe08fc533f8f6e724,2609.03346,september
+arxivlean--september,september|32:arxivlean_proof,openai/gpt-62-astra | gpt-6.2 astra (max),1,29cccd365a67279798da0626c9c55d1d757dd0a6ce69618baa5fcc6e8a94dcf7,2609.16236,september
+arxivlean--september,september|33:arxivlean_proof,openai/gpt-62-astra | gpt-6.2 astra (max),1,9686053f64ef14be188ce45454f72a628c6aaa2f25f02c679ffcfbbfb077ee35,2609.16278,september
+arxivlean--september,september|34:arxivlean_proof,openai/gpt-62-astra | gpt-6.2 astra (max),1,31b3737a9d71ca89a0262e316eaf016ce57fbf92a17a1aa258574aaf6729c314,2609.17027,september
+arxivlean--september,september|35:arxivlean_proof,openai/gpt-62-astra | gpt-6.2 astra (max),1,955f53698db3124eda5634fc457c0242fd970514fb2f7447a0a2606e80fbcc14,2609.18648,september
+arxivlean--september,september|37:arxivlean_proof,openai/gpt-62-astra | gpt-6.2 astra (max),1,35811665be6d7acecbfb4529a0ac88cbed568a3965e1daf4d8c5dc9b7b181aa4,2609.19612,september
+arxivlean--september,september|39:arxivlean_proof,openai/gpt-62-astra | gpt-6.2 astra (max),1,d1a0dfbc5458d232bb54109e6a55c43bc5cd92da609b0e9c4ebfabe94c9eb751,2609.20306,september
+arxivlean--september,september|4:arxivlean_proof,openai/gpt-62-astra | gpt-6.2 astra (max),1,6b56f8ccf588adf506a2cd64f868916e7f945ac154c52d6fe8bd78e607602cb7,2609.03567,september
+arxivlean--september,september|42:arxivlean_proof,openai/gpt-62-astra | gpt-6.2 astra (max),1,0ab2a475c342a852c910f45f2631ba68e80160392e3209051afb7d08e4829834,2609.21101,september
+arxivlean--september,september|43:arxivlean_proof,openai/gpt-62-astra | gpt-6.2 astra (max),1,406bf7e87913a22c36bd47f04de4b70b99178a0bba7f78278a22280fd8b4d87c,2609.21210,september
+arxivlean--september,september|44:arxivlean_proof,openai/gpt-62-astra | gpt-6.2 astra (max),1,250e4dd25a956bf269d89a0d6e3ab543d5c2dab3f6271051d5f76f302728f5f0,2609.21615,september
+arxivlean--september,september|45:arxivlean_proof,openai/gpt-62-astra | gpt-6.2 astra (max),1,7cff7364cce06d7d63ff2ac8ce145f534dea291643f2b5fc7c67f2cdcad26148,2609.21978,september
+arxivlean--september,september|46:arxivlean_proof,openai/gpt-62-astra | gpt-6.2 astra (max),1,c6b4e067fbd0e979d22deca7a53d2ea414716a1963e85583c5fc059ac8e680f6,2609.22680,september
+arxivlean--september,september|47:arxivlean_disproof,openai/gpt-62-astra | gpt-6.2 astra (max),1,457573c7b9963d2f1b931192b3e9623e0683e968397bd8bb3743e55e4c61d4ae,2609.22928,september
+arxivlean--september,september|49:arxivlean_proof,openai/gpt-62-astra | gpt-6.2 astra (max),1,0242e7db71d0b1a91b66f51ab8a1f4cb0c787a8f02ad8fb5f8bccfd70544a5bc,2609.23035,september
+arxivlean--september,september|50:arxivlean_proof,openai/gpt-62-astra | gpt-6.2 astra (max),1,0f52eeb3bfb4d0df580a54b48126c8524e71c8b3044b9d0a616eed280752e1de,2609.23532,september
+arxivlean--september,september|51:arxivlean_proof,openai/gpt-62-astra | gpt-6.2 astra (max),1,53cc50db6dd1ec5690a0a3f9c5749ea2d6514dda3c4089286ab4d62215d72072,2609.23543,september
+arxivlean--september,september|8:arxivlean_proof,openai/gpt-62-astra | gpt-6.2 astra (max),1,20342a7b46fbda98cb528f0c8e1f9be00e927bfa6ba417a663105a58326e7487,2609.06755,september
+arxivlean--september,september|0:arxivlean_proof,openai/gpt-62-sol | gpt-6.2 sol (max),1,631f5063affb6e620db35221095493b38780b9681b5318c899070b8b692c7488,2609.01010,september
+arxivlean--september,september|1:arxivlean_proof,openai/gpt-62-sol | gpt-6.2 sol (max),1,55ae52db568bacf2e49db3b08f4dce4f24e67bfe705ebe6dac173395b6116d8d,2609.01681,september
+arxivlean--september,september|10:arxivlean_disproof,openai/gpt-62-sol | gpt-6.2 sol (max),1,36d71d60f195cfff57eae600c76489ab1837aab8d8da920ae825be3d760672e9,2609.07481,september
+arxivlean--september,september|12:arxivlean_disproof,openai/gpt-62-sol | gpt-6.2 sol (max),1,c56ea84f5746ad4cf03dcd6ab46d09ce7ab5a2005f26d4074343f347027fdf14,2609.08157,september
+arxivlean--september,september|13:arxivlean_proof,openai/gpt-62-sol | gpt-6.2 sol (max),1,f76cb0e40d57e8539687a2a8946daca0d0425d3c78502e3c1110dcad156e3150,2609.08658,september
+arxivlean--september,september|14:arxivlean_proof,openai/gpt-62-sol | gpt-6.2 sol (max),1,789c0941a56a4885c699e4869f02525b5b3eda8c0424708425aa048e87accd62,2609.09215,september
+arxivlean--september,september|15:arxivlean_proof,openai/gpt-62-sol | gpt-6.2 sol (max),1,90a22360eb9bdbdf8b3504e02d601225a3f13fd69bea447f760139d0a0b2ba3c,2609.10450,september
+arxivlean--september,september|16:arxivlean_disproof,openai/gpt-62-sol | gpt-6.2 sol (max),1,072cf9823016854936e1ab4f4710b3c94e7afb40388dce65c3babcc939f3eb12,2609.10517,september
+arxivlean--september,september|17:arxivlean_proof,openai/gpt-62-sol | gpt-6.2 sol (max),1,96ed24c053736d661caa1fa1bb44be28387247734203da0d94a89c06b63b8f4f,2609.11323,september
+arxivlean--september,september|18:arxivlean_disproof,openai/gpt-62-sol | gpt-6.2 sol (max),1,6e77815bc987fed6fdcc7f8b336bdb195222ac3dfd47045bfcf8c6ef0a048b5c,2609.11418,september
+arxivlean--september,september|19:arxivlean_proof,openai/gpt-62-sol | gpt-6.2 sol (max),1,636290daaab8b70a31f974eff753a5f3867ec7b10c0995b0504f048fb1003db8,2609.11589,september
+arxivlean--september,september|2:arxivlean_disproof,openai/gpt-62-sol | gpt-6.2 sol (max),1,6231c21a2f4a242fa42ce8e5aaea2460f6c506bbf57bcff58923bd7ce5a11e66,2609.01690,september
+arxivlean--september,september|20:arxivlean_proof,openai/gpt-62-sol | gpt-6.2 sol (max),1,baf2f36db640496cdd0daafabe60e02dde447618bee5abfa230b55e19a67afb1,2609.11774,september
+arxivlean--september,september|21:arxivlean_proof,openai/gpt-62-sol | gpt-6.2 sol (max),1,c9defca731980676cb1ec3e69c5f3f01827d9f61a2273fc333f32b240e844141,2609.11813,september
+arxivlean--september,september|22:arxivlean_disproof,openai/gpt-62-sol | gpt-6.2 sol (max),1,6476c16ae8d086e7a6db8fdca861174fdc96d6fe2ad8877190f00c873d43c3a1,2609.11903,september
+arxivlean--september,september|23:arxivlean_proof,openai/gpt-62-sol | gpt-6.2 sol (max),1,9dd309b4b88828afce3ae7896b690766faf477e8e5d475e8cf1bc06ff324e8df,2609.12612,september
+arxivlean--september,september|26:arxivlean_disproof,openai/gpt-62-sol | gpt-6.2 sol (max),1,a212f9a7e1437add7f208728151e86d28fcd84e22d0b570dde8a265e8b341db1,2609.14662,september
+arxivlean--september,september|27:arxivlean_disproof,openai/gpt-62-sol | gpt-6.2 sol (max),1,ca7535e7664b4b611814afa1e387582e644d6bd3243e67b781ec13e56997a32b,2609.14753,september
+arxivlean--september,september|28:arxivlean_proof,openai/gpt-62-sol | gpt-6.2 sol (max),1,9beddf8310c92910955d77a55dabc34355a9184660c3fdc29fa828922bd8bdcb,2609.15531,september
+arxivlean--september,september|29:arxivlean_proof,openai/gpt-62-sol | gpt-6.2 sol (max),1,b2d4ae09f05e6cd2a1bd7e6dba181c2bf96f5fbb0848c89e5d78d5dce8a63c8e,2609.15757,september
+arxivlean--september,september|3:arxivlean_disproof,openai/gpt-62-sol | gpt-6.2 sol (max),1,3092934ea521bed45bba9edfa700ef949e373f9c3dd72a8f5439c75aeba3b629,2609.03346,september
+arxivlean--september,september|32:arxivlean_proof,openai/gpt-62-sol | gpt-6.2 sol (max),1,6ea1df5c8b755e2e6ffb1d126fec597d5444208f8d5037d8fe0989d6af969763,2609.16236,september
+arxivlean--september,september|33:arxivlean_proof,openai/gpt-62-sol | gpt-6.2 sol (max),1,192682793571f0f1f9b2ddb623272b36ca23ef43b712bbbcd2411abaf92edfe9,2609.16278,september
+arxivlean--september,september|34:arxivlean_proof,openai/gpt-62-sol | gpt-6.2 sol (max),1,8d5f906bd37af7b8f284c02aed5957f897c8b301fcac840e0cfa799583ade62f,2609.17027,september
+arxivlean--september,september|35:arxivlean_proof,openai/gpt-62-sol | gpt-6.2 sol (max),1,8a2e5db3d3b7960a5c1fbb71df2493cc6e92063a1e8b9ca273c27ae3a31f523f,2609.18648,september
+arxivlean--september,september|39:arxivlean_proof,openai/gpt-62-sol | gpt-6.2 sol (max),1,dd6306afbab8421e91355cb8c20c3864f8903d65989083f297fde7caebd35749,2609.20306,september
+arxivlean--september,september|42:arxivlean_proof,openai/gpt-62-sol | gpt-6.2 sol (max),1,2b1773fc561b6397efd6edb39991327c26ef4811aa26865dfb6586a8b2023233,2609.21101,september
+arxivlean--september,september|43:arxivlean_proof,openai/gpt-62-sol | gpt-6.2 sol (max),1,7f1fb91bbd70565295b1db66fe1d49d872f951238fc31149f3bed10f61556d2e,2609.21210,september
+arxivlean--september,september|44:arxivlean_proof,openai/gpt-62-sol | gpt-6.2 sol (max),1,e412b254bdb7e08a033e8d864939eb0fbd9fb6ead20ae5a2501dbb72a51cfe64,2609.21615,september
+arxivlean--september,september|46:arxivlean_proof,openai/gpt-62-sol | gpt-6.2 sol (max),1,84e18eb0678d10e21f4ec931cddab0792bb21fe564b9b3728701394afb0cf632,2609.22680,september
+arxivlean--september,september|47:arxivlean_disproof,openai/gpt-62-sol | gpt-6.2 sol (max),1,f0f64984ce17d1792c7273b6dcf0748b4e2e395f80ab8f99ba0b0c5f559d3fa3,2609.22928,september
+arxivlean--september,september|5:arxivlean_proof,openai/gpt-62-sol | gpt-6.2 sol (max),1,c6f39ff75f4ffe2dd8064d6665c0177d366d75b60db85d258ca23d343d82beeb,2609.03799,september
+arxivlean--september,september|50:arxivlean_proof,openai/gpt-62-sol | gpt-6.2 sol (max),1,6a2dcc924cbff34acb0e07040a363982f062d510a76123b835552a95789ad302,2609.23532,september
+arxivlean--september,september|8:arxivlean_proof,openai/gpt-62-sol | gpt-6.2 sol (max),1,2d524c2c5fb6768c0895c4282c4bc0b1fa297bbcef292d116b7eeb2c0e045070,2609.06755,september
+arxivlean--september,september|14:arxivlean_proof,qwen/qwen3.8_2.4t_a95b | qwen3.8-2.4t-a95b (max),1,213e415fc434ba26377015aa431b82e15e9f037b03490e60a8735785e85c388e,2609.09215,september
+arxivlean--september,september|14:arxivlean_proof,qwen/qwen4_max | qwen4 max,1,cea6f6e6159e02ec8f91329b244c8b0e9c3f33d36882a229d203c83eab8e31f8,2609.09215,september
+arxivlean--september,september|5:arxivlean_proof,qwen/qwen4_max | qwen4 max,1,5b90968e22fd3b57f465053690bf33f649841f35335f34771999941762e24326,2609.03799,september

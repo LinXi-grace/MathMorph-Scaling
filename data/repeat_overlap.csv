@@ -1,0 +1,5 @@
+policy,kind,item,False,True
+all,direct,march|3:exists_reversible_nearest_neighbor_chain_on_cycle,0.3786549707602339,0.482620320855615
+all,helpers,march|3:exists_reversible_nearest_neighbor_chain_on_cycle,0.3076923076923077,0.482620320855615
+screened,direct,march|3:exists_reversible_nearest_neighbor_chain_on_cycle,0.5192307692307692,0.55
+screened,helpers,march|3:exists_reversible_nearest_neighbor_chain_on_cycle,0.3076923076923077,0.55
